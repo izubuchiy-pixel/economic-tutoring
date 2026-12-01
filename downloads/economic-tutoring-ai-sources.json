@@ -1,14 +1,14 @@
 {
   "status": "GENERATED_PUBLIC_INFORMATION_SNAPSHOT",
-  "generated_at_jst": "2026-11-13T13:43:58.701758+09:00",
-  "source_base_commit": "d76c69565e614cc541f315264c527f78657a85cf",
+  "generated_at_jst": "2026-12-01T18:19:39.902717+09:00",
+  "source_base_commit": "04dfaeba4cd258a1b8f355a70f6518d8de2a6a46",
   "page_count": 54,
   "guide_count": 9,
   "product_count": 7,
   "config_sha256": "b344f2adfb60f50aa1aa7ecbe8a879aca1eab6842443f60ded76433ca2a34631",
   "pack_file": "economic-tutoring-ai-information.txt",
-  "pack_sha256": "7b9f06c5a6de151f955966e6051b4a15d87c28520a4871547229d70d7716fb45",
-  "pack_bytes": 974335,
+  "pack_sha256": "84feb7d01ea4740935478cb59cc4006e03d5b1e964d4af74d1bbbc8a647e654f",
+  "pack_bytes": 976596,
   "sns_changed": false,
   "excluded_pages": [
     "404.html (error navigation)",
@@ -77,7 +77,7 @@
       "file": "guides/index.html",
       "url": "https://economic-tutoring.pages.dev/guides/",
       "title": "大学の経済学・統計学 学習ガイド｜economic_tutoring",
-      "html_sha256": "e088658681abd26579e4daf2d10c1c11d3bf2b2225e3e4c492a94a70511eb7a8",
+      "html_sha256": "eecb9d9a970781ba87708f3250f8081d200ffee01006de9ca7604072ff8a67b8",
       "text_sha256": "f571bd0eb28e967cc493e39f4a2ddfa24af9339e97121d3f793aee6d31084f74"
     },
     {
@@ -119,8 +119,8 @@
       "file": "index.html",
       "url": "https://economic-tutoring.pages.dev/",
       "title": "大学の経済学・統計学専門オンライン個別指導｜economic_tutoring",
-      "html_sha256": "889a4f27cec280770ed1ed758cb63c90459ea1dad2be7b524919b61b0dc35e33",
-      "text_sha256": "1835f960b6b57902ac328b17db02f00fbf92496a8f1f5122c4938530a84d2f67"
+      "html_sha256": "992c1b209c882ba54440e79b09d46f784a50cfc07bb778415384fb1b5afb28dd",
+      "text_sha256": "29a186f96bc0fe4547d21972123b5fc7097f0ed4b65b0a5a360061eb9d38b717"
     },
     {
       "file": "instagram/index.html",
@@ -161,7 +161,7 @@
       "file": "subjects.html",
       "url": "https://economic-tutoring.pages.dev/subjects",
       "title": "大学のミクロ・マクロ・統計・計量・経済数学｜対応科目｜economic_tutoring",
-      "html_sha256": "221debf53e311c4389cfb8bcbd88f97e36ee04260d820893ad27fd40d01cd348",
+      "html_sha256": "74b16d7e04f6f9753ba62243f17429654c0f514985d9d90ee41236d2e2e92666",
       "text_sha256": "79164e44c4a7ac797339817a14bc9b5d9b0dddef1bb350864bede8f6f6cb5142"
     },
     {
@@ -210,8 +210,8 @@
       "file": "universities/hosei/economics-math/index.html",
       "url": "https://economic-tutoring.pages.dev/universities/hosei/economics-math/",
       "title": "法政大学のビジネス数学入門B｜微分・確率の学び直しと個別指導",
-      "html_sha256": "9668e60bf884167c97a94d0e6d2ba9cae1328bd53fdc092f323b31f99912f618",
-      "text_sha256": "8fd0c283779ef1a4620d4361e49c10a828bce36d34157121fda27796af66ceb5"
+      "html_sha256": "9be8e56811194b5e11526b047e4e2c027622e3607c0c3a8e7f03b2aeb6e158d0",
+      "text_sha256": "2fd690b2fde255e2f5d675c21f426ad047ad4d1175a3b110304291ca23945305"
     },
     {
       "file": "universities/index.html",
@@ -231,8 +231,8 @@
       "file": "universities/keio/economics-math/index.html",
       "url": "https://economic-tutoring.pages.dev/universities/keio/economics-math/",
       "title": "慶應経済の数学概論・微分積分｜授業に合わせた経済数学サポート",
-      "html_sha256": "fd844b8dab2ec0b1de3393560bf37e3fe663920f0c6bc41b02dc7bda848f329e",
-      "text_sha256": "c0ea32fa10b7ef7b5f21879862b28caad2cfe1055c354e3d3d9586167a7c60f7"
+      "html_sha256": "74ce83483d719bc89b21c273ee1a46908fb9253ea97eef1e1bd35286583a17fb",
+      "text_sha256": "dd5c1feeac8c6adcb76b58d5734757aa97974e4568d7bab656b3184cf3dfbaf0"
     },
     {
       "file": "universities/keio/macroeconomics/index.html",

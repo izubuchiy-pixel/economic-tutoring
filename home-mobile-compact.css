@@ -1,0 +1,17 @@
+
+/* This stylesheet is loaded only by the home page. */
+.home-mobile-only { display:none; }
+@media(max-width:640px) {
+  body[data-page="top"] .home-mobile-only { display:block; }
+  body[data-page="top"] :is(.home-desktop-lead,.photo-feature,#other-learners,#services,#subjects,#entry-routes,#contact) { display:none; }
+  body[data-page="top"] .service-first-hero .photo-intro { gap:12px; padding-block:24px 18px; }
+  body[data-page="top"] .service-first-hero .hub-kicker { display:none; }
+  body[data-page="top"] .service-first-hero .intro-body .home-mobile-lead { margin:0; font-size:16px; line-height:1.65; color:#30392e; }
+  body[data-page="top"] .service-first-hero .hero-actions { margin:15px 0 0; }
+  body[data-page="top"] .service-first-hero .hero-actions a[href="/pricing"] { display:none; }
+  body[data-page="top"] .service-first-hero .hero-actions a[href="/consultation/"] { min-height:44px; background:#3d4a35!important; color:#fff!important; border-color:#3d4a35!important; }
+  body[data-page="top"] .service-first-hero .hero-small { margin-top:8px; font-size:13px; color:#465342; }
+  body[data-page="top"] .home-mobile-routes { padding-bottom:20px; }
+  body[data-page="top"] .home-mobile-routes a { display:flex; align-items:center; min-height:45px; padding:6px 0; gap:10px; justify-content:space-between; border-top:1px solid #d6d5c5; font-weight:650; color:#34432d; }
+  body[data-page="top"] .home-mobile-routes a:last-child { border-bottom:1px solid #d6d5c5; }
+}
