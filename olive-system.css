@@ -12,3 +12,11 @@ body,.hub-page{background:#f6f1e8;color:#30392e;font-size:16px;line-height:1.95}
 @media(max-width:800px){.hub-short-contact>.shell{display:block}.hub-short-contact .button{margin-top:18px}.hub-service-list h3{font-size:18px}.hub-service-list>a{gap:18px}.candidate-art{min-height:310px}.home-hero h1{font-size:28px}.hub-short-contact h2{font-size:27px}}
 
 body[data-page="top"] .hub-mobile-cta{display:none!important}
+
+/* Light olive callout replaces the former navy background. */
+.hub-page .hub-callout h2 { color:#30392e; }
+.hub-page .hub-callout p { color:#465342; }
+.hub-page .hub-callout span { color:#4b5b40; }
+.hub-page .hub-callout .text-link,
+.hub-page .hub-callout .text-link:hover { color:#34432d; text-decoration-color:currentColor; }
+.hub-page .hub-callout :focus-visible { outline-color:#4b5b40; }
