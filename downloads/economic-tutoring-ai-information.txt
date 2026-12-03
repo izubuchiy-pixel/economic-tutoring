@@ -1,5 +1,5 @@
 Economic Tutoring｜自分のAIに渡す公開情報パック
-作成日時：2026-12-01T18:19:39+09:00（日本時間）
+作成日時：2026-12-03T18:59:14+09:00（日本時間）
 対象：公式HPで公開しているサービス情報・教材本文・大学別案内・利用条件と、今回運営者が確認した授業案内。
 公式の公開案内を、ご自身のAIで確認するための資料です。料金・サービスの変更ではありません。
 
@@ -3573,6 +3573,14 @@ A QUIET MOMENT FOR LEARNING / 学びの風景・生成イメージ
 
 料金・受け方 →対応科目 →大学・科目別の案内 →大学院・資格学習・社会人の方へ →入学前の学び（準備中） →
 
+数学が苦手でも、 大学の統計学を基礎から
+
+必修や再履修で統計学につまずいている方へ。いま受けている授業の資料や問題に合わせて、必要な数学の基礎に戻りながら、試験で自分で解けるように練習します。
+
+統計学の無料ガイドを読む →無料でメール相談する →
+
+メール相談は無料です。有料体験とは別です。
+
 SERVICES
 
 必要な支援と、料金。
@@ -3655,6 +3663,8 @@ CONTACT
 ・https://economic-tutoring.pages.dev/universities/
 
 ・https://economic-tutoring.pages.dev/before-university/
+
+・https://economic-tutoring.pages.dev/guides/university-statistics-study-order
 
 ・https://economic-tutoring.pages.dev/pricing#single
 

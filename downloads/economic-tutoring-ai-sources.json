@@ -1,14 +1,14 @@
 {
   "status": "GENERATED_PUBLIC_INFORMATION_SNAPSHOT",
-  "generated_at_jst": "2026-12-01T18:19:39.902717+09:00",
-  "source_base_commit": "04dfaeba4cd258a1b8f355a70f6518d8de2a6a46",
+  "generated_at_jst": "2026-12-03T18:59:14.961939+09:00",
+  "source_base_commit": "fa2e0e34ad6776bd42190ae5737719d58af8ff06",
   "page_count": 54,
   "guide_count": 9,
   "product_count": 7,
   "config_sha256": "b344f2adfb60f50aa1aa7ecbe8a879aca1eab6842443f60ded76433ca2a34631",
   "pack_file": "economic-tutoring-ai-information.txt",
-  "pack_sha256": "84feb7d01ea4740935478cb59cc4006e03d5b1e964d4af74d1bbbc8a647e654f",
-  "pack_bytes": 976596,
+  "pack_sha256": "448e5d16a3142fe26b4466206974bde875401c9e6bde9c245255fc238d6f1bea",
+  "pack_bytes": 977105,
   "sns_changed": false,
   "excluded_pages": [
     "404.html (error navigation)",
@@ -119,8 +119,8 @@
       "file": "index.html",
       "url": "https://economic-tutoring.pages.dev/",
       "title": "大学の経済学・統計学専門オンライン個別指導｜economic_tutoring",
-      "html_sha256": "992c1b209c882ba54440e79b09d46f784a50cfc07bb778415384fb1b5afb28dd",
-      "text_sha256": "29a186f96bc0fe4547d21972123b5fc7097f0ed4b65b0a5a360061eb9d38b717"
+      "html_sha256": "860b0e3738fec8dbcb88af36d52c8b44890d0178785940f7ca1159bb1f6de9e8",
+      "text_sha256": "81e8a666bbc7cd293ee382f3dfb4b5d939fabf562576b085929559046916a085"
     },
     {
       "file": "instagram/index.html",
