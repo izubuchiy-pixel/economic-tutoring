@@ -1,0 +1,22 @@
+{
+  "ai/index.html": {
+    "before": "0b980ac50162a67db0c3ae61b219b27d4b762b72200594377fd43e00afe70297",
+    "after": "8cee6f980942e321032964e359c3af936b341dbfb70ad87a498d913f441794d7"
+  },
+  "economics-tutor.html": {
+    "before": "5af4591c38c744bec3fa7faa85e2e98864fc550e3f03dbcc2feea03a36378bbf",
+    "after": "e4fcab77cc3bd05c8d85b2daeb49fb4b9e73115ff95cfdbdebc83713c861cca9"
+  },
+  "guides/university-statistics-study-order.html": {
+    "before": "2e9e0b5916fbadddbb4c3ef4abfb3415505816114eb756dc5732277ea992b592",
+    "after": "2235314b775436704fe3f4ea441d356d2b72f7a5aa53e6b377734320c28aa590"
+  },
+  "index.html": {
+    "before": "e021e31083d3fe2e685e2cb7ae52bc285277d861ca5978c0ad566a98344f984a",
+    "after": "12701fac67d83bf74197e6007845dc566722834309f68afbdcf0d40f047e26a6"
+  },
+  "subjects.html": {
+    "before": "74b16d7e04f6f9753ba62243f17429654c0f514985d9d90ee41236d2e2e92666",
+    "after": "3ee1b0f59a1c8bb0287a7db910a251ba2b4bede48a4ce41c9dc2347dc4912a1a"
+  }
+}

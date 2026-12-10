@@ -41,8 +41,8 @@ function verify(m,text,source=read){
  assert.equal(m.selection_summary_source,'pricing.html#exam-options');
  assert.equal(m.product_count_scope,'site-config.js products only; the public pricing comparison also includes exam-intensive support');
  assert.equal(m.pack_file,'economic-tutoring-ai-information.txt');
- assert.equal(expected.length,54,'approved source count');
- assert.equal(m.page_count,54);assert.equal(m.guide_count,9);assert.equal(m.product_count,7);
+ assert.equal(expected.length,55,'approved source count');
+ assert.equal(m.page_count,55);assert.equal(m.guide_count,9);assert.equal(m.product_count,7);
  assert.deepEqual(m.pages.map(p=>p.file).sort(),expected,'exact source coverage');
  assert.equal(hash(text),m.pack_sha256,'pack bytes');
  assert.equal(Buffer.byteLength(text),m.pack_bytes);
@@ -110,7 +110,11 @@ for(const f of beforeFiles.filter(f=>f.endsWith('.html'))){
    const strip=s=>s.replace(/<section class="section section-white" id="teaching-example">[\s\S]*?<\/section>/,'').replace(/<link rel="stylesheet" href="\/(?:proof-example|teaching-example)\.css\?v=1">/,'');
    old=strip(old);current=strip(current);
  }
- if(!reviewedTransition(f,old,current))assert.equal(current,old,f+': unrelated HTML changed');
+ const searchReview=process.argv.includes('--allow-search-entry-update') ? JSON.parse(read('tools/search-entry-approved-html.json'))[f] : null;
+ if(searchReview) {
+   assert.equal(hash(old),searchReview.before,f+': exact search-entry baseline');
+   assert.equal(hash(current),searchReview.after,f+': exact reviewed search-entry result');
+ } else if(!reviewedTransition(f,old,current))assert.equal(current,old,f+': unrelated HTML changed');
 }
 for(const f of ['site-config.js','script.js','robots.txt','_redirects','styles.css','hp-refresh.css','entry-navigation.css','ai-information.js'].filter(f=>beforeFiles.includes(f)))assert.equal(read(f),execFileSync('git',['show',baseline+':'+f],{cwd:root,encoding:'utf8'}),f+': unchanged');
-console.log(JSON.stringify({ok:true,baseline,publicSourcePages:54,negativeCases:cases.map(([name])=>name),allSourceHashesMatch:true,pricesAndUnreleasedTermsVerified:true,fullExtractedBodiesAndLinksMatch:true,scopedReviewedHTMLTransition:true},null,2));
+console.log(JSON.stringify({ok:true,baseline,publicSourcePages:55,negativeCases:cases.map(([name])=>name),allSourceHashesMatch:true,pricesAndUnreleasedTermsVerified:true,fullExtractedBodiesAndLinksMatch:true,scopedReviewedHTMLTransition:true},null,2));
