@@ -1,5 +1,5 @@
 Economic Tutoring｜自分のAIに渡す公開情報パック
-作成日時：2026-12-10T18:53:29+09:00（日本時間）
+作成日時：2026-12-11T07:52:03+09:00（日本時間）
 対象：公式HPで公開しているサービス情報・教材本文・大学別案内・利用条件と、今回運営者が確認した授業案内。
 公式の公開案内を、ご自身のAIで確認するための資料です。料金・サービスの変更ではありません。
 
@@ -28,7 +28,7 @@ AIが添付ファイルを読めるか、全文を扱えるかは利用先・設
 情報の範囲・読み方
 ・第1部：正式な設定に基づく料金・サービス・条件の一覧。
 ・第2部：今回の運営者回答に基づく授業・申込み・準備の補足。運営者が確認した指導方法を含みます。
-・第3部：公式HPの公開情報54ページの本文と本文内リンク。無料学習ガイド9本の解答・解説も含めます（エラー表示用ページは除外）。
+・第3部：公式HPの公開情報55ページの本文と本文内リンク。無料学習ガイド9本の解答・解説も含めます（エラー表示用ページは除外）。
 ・公開情報「一式」とは上記の範囲です。非公開の運用資料、顧客情報、フォーム回答、認証情報、個別契約・予約在庫・残席は含みません。他事業の情報も含みません。
 ・外部note記事、SNS投稿全履歴、ログイン後の受講者専用環境は取り込んでいません。本文中の外部リンクは案内先であり、その内容を読んだ証拠ではありません。
 ・HTMLの本文をテキスト化しています。画像・図は代替テキストの範囲のみ。見た目、動画・音声、動的画面の全内容は再現しません。見出し・表・数式はテキスト表記です。
@@ -246,7 +246,7 @@ Instagram：https://www.instagram.com/economic_tutoring/
 
 
 第3部｜公式HPの公開本文・関連リンク
-目次（54ページ）
+目次（55ページ）
 
 01. 私たちの学び方｜Economic Tutoringお小遣いと平均の位置お小遣いと平均の位置お小遣いと平均の位置
     https://economic-tutoring.pages.dev/approach/
@@ -254,7 +254,7 @@ Instagram：https://www.instagram.com/economic_tutoring/
 02. ご相談・初回体験｜Economic Tutoring
     https://economic-tutoring.pages.dev/consultation/
 
-03. 大学生の経済学塾・オンライン家庭教師｜授業・単位対策｜economic_tutoring
+03. 大学生の経済学家庭教師・経済数学の個別指導｜料金と相談｜ET
     https://economic-tutoring.pages.dev/economics-tutor
 
 04. 回帰係数を因果と読めない理由｜計量経済学のつまずき｜economic_tutoring
@@ -287,7 +287,7 @@ Instagram：https://www.instagram.com/economic_tutoring/
 13. 標準偏差と標準誤差の違い｜大学統計学がわからないとき｜economic_tutoring
     https://economic-tutoring.pages.dev/guides/university-statistics-study-order
 
-14. 大学の経済学・統計学専門オンライン個別指導｜economic_tutoring
+14. 大学生の経済学・統計学・経済数学｜オンライン家庭教師・個別指導｜ET
     https://economic-tutoring.pages.dev/
 
 15. Instagramからご覧の方へ｜economic_tutoring
@@ -305,109 +305,112 @@ Instagram：https://www.instagram.com/economic_tutoring/
 19. プライバシーポリシー｜economic_tutoring
     https://economic-tutoring.pages.dev/privacy
 
-20. 大学のミクロ・マクロ・統計・計量・経済数学｜対応科目｜economic_tutoring
+20. 大学の統計学・期末試験対策｜必修・再履修のオンライン個別指導｜ET
+    https://economic-tutoring.pages.dev/statistics-exam/
+
+21. 大学のミクロ・マクロ・統計・計量・経済数学｜対応科目｜economic_tutoring
     https://economic-tutoring.pages.dev/subjects
 
-21. 利用案内・受講規約｜economic_tutoring
+22. 利用案内・受講規約｜economic_tutoring
     https://economic-tutoring.pages.dev/terms
 
-22. 特定商取引法に基づく表記｜economic_tutoring
+23. 特定商取引法に基づく表記｜economic_tutoring
     https://economic-tutoring.pages.dev/tokusho
 
-23. 青山学院大学の入門経済数学｜関数・微分の学び直しと個別指導
+24. 青山学院大学の入門経済数学｜関数・微分の学び直しと個別指導
     https://economic-tutoring.pages.dev/universities/aoyama-gakuin/economics-math/
 
-24. 中央大学の基礎数学・経済数学｜微分と利潤最大化の学び直し
+25. 中央大学の基礎数学・経済数学｜微分と利潤最大化の学び直し
     https://economic-tutoring.pages.dev/universities/chuo/economics-math/
 
-25. 同志社大学の経済数学Ⅰ・Ⅱ｜偏微分の前提から学び直す個別指導
+26. 同志社大学の経済数学Ⅰ・Ⅱ｜偏微分の前提から学び直す個別指導
     https://economic-tutoring.pages.dev/universities/doshisha/economics-math/
 
-26. 学習院大学の経済数学｜予算制約・グラフから学び直す個別指導
+27. 学習院大学の経済数学｜予算制約・グラフから学び直す個別指導
     https://economic-tutoring.pages.dev/universities/gakushuin/economics-math/
 
-27. 法政大学のビジネス数学入門B｜微分・確率の学び直しと個別指導
+28. 法政大学のビジネス数学入門B｜微分・確率の学び直しと個別指導
     https://economic-tutoring.pages.dev/universities/hosei/economics-math/
 
-28. 大学別の経済学・経済数学サポート｜早慶・上智ほか21大学
+29. 大学別の経済学・経済数学サポート｜早慶・上智ほか21大学
     https://economic-tutoring.pages.dev/universities/
 
-29. 関西大学の経済数学｜経済ツール入門からの復習と個別指導
+30. 関西大学の経済数学｜経済ツール入門からの復習と個別指導
     https://economic-tutoring.pages.dev/universities/kansai/economics-math/
 
-30. 慶應経済の数学概論・微分積分｜授業に合わせた経済数学サポート
+31. 慶應経済の数学概論・微分積分｜授業に合わせた経済数学サポート
     https://economic-tutoring.pages.dev/universities/keio/economics-math/
 
-31. 慶應義塾大学のマクロ経済学｜乗数効果・国民所得の個別指導
+32. 慶應義塾大学のマクロ経済学｜乗数効果・国民所得の個別指導
     https://economic-tutoring.pages.dev/universities/keio/macroeconomics/
 
-32. 慶應義塾大学のミクロ経済学｜消費者の選択・効用最大化の個別指導
+33. 慶應義塾大学のミクロ経済学｜消費者の選択・効用最大化の個別指導
     https://economic-tutoring.pages.dev/universities/keio/microeconomics/
 
-33. 近畿大学の経済数学Ⅰ・Ⅱ｜微分・積分と費用関数の学び直し
+34. 近畿大学の経済数学Ⅰ・Ⅱ｜微分・積分と費用関数の学び直し
     https://economic-tutoring.pages.dev/universities/kindai/economics-math/
 
-34. 駒澤大学の経済数学｜Σ・平均・ばらつきの学び直しと個別指導
+35. 駒澤大学の経済数学｜Σ・平均・ばらつきの学び直しと個別指導
     https://economic-tutoring.pages.dev/universities/komazawa/economics-math/
 
-35. 甲南大学の数学入門・経済数学｜連立方程式・行列の学び直し
+36. 甲南大学の数学入門・経済数学｜連立方程式・行列の学び直し
     https://economic-tutoring.pages.dev/universities/konan/economics-math/
 
-36. 関西学院大学の経済数学入門についていけない方へ｜economic_tutoring
+37. 関西学院大学の経済数学入門についていけない方へ｜economic_tutoring
     https://economic-tutoring.pages.dev/universities/kwansei-gakuin/economics-math/
 
-37. 関西学院大学のマクロ経済学｜名目GDP・実質GDPを学び直す個別指導
+38. 関西学院大学のマクロ経済学｜名目GDP・実質GDPを学び直す個別指導
     https://economic-tutoring.pages.dev/universities/kwansei-gakuin/macroeconomics/
 
-38. 関西学院大学のミクロ経済学｜独占・限界収入を学び直す個別指導
+39. 関西学院大学のミクロ経済学｜独占・限界収入を学び直す個別指導
     https://economic-tutoring.pages.dev/universities/kwansei-gakuin/microeconomics/
 
-39. 京都産業大学の経済数学入門｜一次関数・損益分岐の学び直し
+40. 京都産業大学の経済数学入門｜一次関数・損益分岐の学び直し
     https://economic-tutoring.pages.dev/universities/kyoto-sangyo/economics-math/
 
-40. 明治大学の数量経済分析｜割合・指数・数学の学び直しと個別指導
+41. 明治大学の数量経済分析｜割合・指数・数学の学び直しと個別指導
     https://economic-tutoring.pages.dev/universities/meiji/economics-math/
 
-41. 日本大学経済学部の数学・基礎ミクロ｜割合と弾力性の学び直し
+42. 日本大学経済学部の数学・基礎ミクロ｜割合と弾力性の学び直し
     https://economic-tutoring.pages.dev/universities/nihon/economics-math/
 
-42. 立教大学の経済数学入門｜行列・微分の学び直しと個別指導
+43. 立教大学の経済数学入門｜行列・微分の学び直しと個別指導
     https://economic-tutoring.pages.dev/universities/rikkyo/economics-math/
 
-43. 立教大学のマクロ経済学｜失業率・労働力人口を学び直す個別指導
+44. 立教大学のマクロ経済学｜失業率・労働力人口を学び直す個別指導
     https://economic-tutoring.pages.dev/universities/rikkyo/macroeconomics/
 
-44. 立教大学のミクロ経済学｜外部性・市場の失敗を学び直す個別指導
+45. 立教大学のミクロ経済学｜外部性・市場の失敗を学び直す個別指導
     https://economic-tutoring.pages.dev/universities/rikkyo/microeconomics/
 
-45. 立命館大学の経済数学｜高校数学の前提からの復習と個別指導
+46. 立命館大学の経済数学｜高校数学の前提からの復習と個別指導
     https://economic-tutoring.pages.dev/universities/ritsumeikan/economics-math/
 
-46. 龍谷大学の経済数学｜平均費用・限界費用の違いから学び直す
+47. 龍谷大学の経済数学｜平均費用・限界費用の違いから学び直す
     https://economic-tutoring.pages.dev/universities/ryukoku/economics-math/
 
-47. 専修大学のミクロ経済学入門｜需要供給の計算・グラフの学び直し
+48. 専修大学のミクロ経済学入門｜需要供給の計算・グラフの学び直し
     https://economic-tutoring.pages.dev/universities/senshu/economics-math/
 
-48. 上智大学の経済数学・経済数学解析が分からない方へ｜economic_tutoring
+49. 上智大学の経済数学・経済数学解析が分からない方へ｜economic_tutoring
     https://economic-tutoring.pages.dev/universities/sophia/economics-math/
 
-49. 上智大学のマクロ経済学｜IS-LM・金融政策の学び直しと個別指導
+50. 上智大学のマクロ経済学｜IS-LM・金融政策の学び直しと個別指導
     https://economic-tutoring.pages.dev/universities/sophia/macroeconomics/
 
-50. 上智大学のミクロ経済学｜税の負担・需要供給から学び直す個別指導
+51. 上智大学のミクロ経済学｜税の負担・需要供給から学び直す個別指導
     https://economic-tutoring.pages.dev/universities/sophia/microeconomics/
 
-51. 東洋大学の経済学の数学入門｜金利・現在価値から学び直す
+52. 東洋大学の経済学の数学入門｜金利・現在価値から学び直す
     https://economic-tutoring.pages.dev/universities/toyo/economics-math/
 
-52. 早稲田大学のマクロ経済学｜GDP・付加価値から学び直す個別指導
+53. 早稲田大学のマクロ経済学｜GDP・付加価値から学び直す個別指導
     https://economic-tutoring.pages.dev/universities/waseda/macroeconomics/
 
-53. 早稲田大学のミクロ経済学｜需要曲線・市場均衡から学び直す個別指導
+54. 早稲田大学のミクロ経済学｜需要曲線・市場均衡から学び直す個別指導
     https://economic-tutoring.pages.dev/universities/waseda/microeconomics/
 
-54. 受講者専用学習環境・月4回・学習確認コース｜economic_tutoring
+55. 受講者専用学習環境・月4回・学習確認コース｜economic_tutoring
     https://economic-tutoring.pages.dev/web-learning
 
 
@@ -651,21 +654,21 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 03｜大学生の経済学塾・オンライン家庭教師｜授業・単位対策｜economic_tutoring
+資料 03｜大学生の経済学家庭教師・経済数学の個別指導｜料金と相談｜ET
 公式URL：https://economic-tutoring.pages.dev/economics-tutor
 本文
 トップ ／ 経済学塾・オンライン家庭教師
 
 ECONOMICS ONLINE TUTORING
 
-大学の経済学に対応する、
-オンラインの個別指導。
+大学の経済学を、
+オンラインで個別指導。
 
 校舎へ通う集団塾ではなく、ミクロ・マクロ経済学、統計学、計量経済学、経済数学を扱う1対1のオンライン指導です。講義資料・指定教材・試験範囲に合わせます。
 
-初回相談・体験を申し込む対応科目を見る
+無料でメール相談する対応科目を見る
 
-全国オンライン・入会金なし・単発利用可。初回相談・体験は60分3,000円（税込）。フォーム送信だけで契約・支払いは確定しません。
+メール相談は無料です。これから継続的な受講を検討する方の初回相談・体験は60分3,000円（税込）の有料サービスです。単発・短期の申込みに体験は必須ではありません。フォーム送信だけで契約・支払いは確定しません。
 
 WHY SPECIALIZED SUPPORT
 
@@ -3314,6 +3317,8 @@ Instagram DM またはメール
 資料 13｜標準偏差と標準誤差の違い｜大学統計学がわからないとき｜economic_tutoring
 公式URL：https://economic-tutoring.pages.dev/guides/university-statistics-study-order
 本文
+試験日・範囲から復習の優先を決めたい方へ：統計学の期末試験対策 →
+
 トップ ／統計学 ／ 標準誤差と推測統計
 
 UNIVERSITY STATISTICS — INFERENCE
@@ -3539,6 +3544,8 @@ Instagram DM またはメール
 
 本文内のリンク（同一ページ内へのリンクを含む）
 
+・https://economic-tutoring.pages.dev/statistics-exam/
+
 ・https://economic-tutoring.pages.dev/
 
 ・https://economic-tutoring.pages.dev/subjects#statistics
@@ -3563,7 +3570,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 14｜大学の経済学・統計学専門オンライン個別指導｜economic_tutoring
+資料 14｜大学生の経済学・統計学・経済数学｜オンライン家庭教師・個別指導｜ET
 公式URL：https://economic-tutoring.pages.dev/
 本文
 ECONOMICS / MATHEMATICS / STATISTICS
@@ -3576,7 +3583,7 @@ ECONOMICS / MATHEMATICS / STATISTICS
 経済学・数学・統計学を、意味から理解するための
 オンライン個別指導と学習サポートです。
 
-大学の経済学・統計学・経済数学のオンライン個別指導。講義で分からなかった式や、試験前の1問から。
+大学生の経済学・統計学・経済数学をオンライン個別指導。講義で分からなかった式や、試験前の1問から。
 
 料金・サービスを見る →無料でメール相談する →
 
@@ -3595,7 +3602,7 @@ A QUIET MOMENT FOR LEARNING / 学びの風景・生成イメージ
 
 必修や再履修で統計学につまずいている方へ。いま受けている授業の資料や問題に合わせて、必要な数学の基礎に戻りながら、試験で自分で解けるように練習します。
 
-統計学の無料ガイドを読む →無料でメール相談する →
+統計学の期末試験対策を見る →統計学の無料ガイドを読む →無料でメール相談する →
 
 メール相談は無料です。有料体験とは別です。
 
@@ -3681,6 +3688,8 @@ CONTACT
 ・https://economic-tutoring.pages.dev/universities/
 
 ・https://economic-tutoring.pages.dev/before-university/
+
+・https://economic-tutoring.pages.dev/statistics-exam/
 
 ・https://economic-tutoring.pages.dev/guides/university-statistics-study-order
 
@@ -4881,7 +4890,119 @@ economic.tutoring.office@gmail.com
 
 
 ==================================================
-資料 20｜大学のミクロ・マクロ・統計・計量・経済数学｜対応科目｜economic_tutoring
+資料 20｜大学の統計学・期末試験対策｜必修・再履修のオンライン個別指導｜ET
+公式URL：https://economic-tutoring.pages.dev/statistics-exam/
+本文
+トップ ／統計学 ／ 期末試験対策
+
+UNIVERSITY STATISTICS
+
+大学の統計学、
+期末試験への進め方。
+
+講義プリント・試験範囲・残り時間から、先に取り組む問題を一緒に整理します。必修や再履修、数学にブランクがある方も、いまの授業に必要な基礎から確認するオンライン個別指導です。
+
+無料でメール相談する →相談内容と対応範囲を見る
+
+メール相談は無料です。有料体験とは別です。対応可否は講義資料を確認してご案内します。
+
+必修・再履修も、
+必要な基礎から。
+
+文系で、数学から離れていたら？
+
+分数・平方根・Σ・式への代入など、今の問題で必要なところから確認します。微分や積分が範囲に入る場合は、その授業の前提に合わせます。
+
+再履修で、前の範囲も曖昧なときは？
+
+いまの担当教員の範囲表と演習を優先します。過去に止まった問題も参考にしながら、記述統計・確率・分布・推定・検定のうち、今回必要なつながりを整理します。
+
+試験まで2週間など、時間が短い場合は？
+
+日程、範囲、現在の理解、使える学習時間を確認して、対応可否と優先範囲をご案内します。全範囲の完了、単位取得や得点は保証しません。
+
+まず自分で確認する：標準偏差・標準誤差・推定と検定の無料ガイド →
+
+相談は科目・試験日から。
+
+分かる範囲で「科目名・試験日・困っていること」をお知らせください。最初のフォームに講義プリントや答案を添付する必要はありません。資料の確認方法はその後にご案内します。
+
+単発・短期でも、継続でも、まだ未定でも相談できます。メール相談は無料。これから継続的な受講を検討している方の初回相談・体験は60分3,000円（税込）で、単発・短期に体験は必須ではありません。
+
+回数・料金・含まれる支援を見る →オンライン個別指導の受け方を見る →
+
+フォーム送信だけで契約・支払いは確定しません。課題や試験答案の代行は行いません。
+
+相談の入口
+
+プランは未定でも、
+相談できます。
+
+科目と、いま困っていることを分かる範囲で。「どこが分からないか」が整理できていなくても大丈夫です。
+
+メールでのご相談は無料です。
+単発・短期の利用、継続的な学習支援、まだ決まっていない方も、同じ窓口でご相談いただけます。
+
+これから継続的な受講を検討している方の初回相談・体験は60分3,000円（税込）。メール相談とは別の有料サービスです。単発・短期の申込みに体験は必須ではありません。
+体験の内容・条件を見る →
+
+CONSULTATION FORM
+
+フォームで、今の状況を送る。
+
+大学・学年、科目、希望時期、困りごとなどを入力します。講義資料や答案の添付は不要です。
+
+困りごとの書き方の例を見る
+
+統計学の検定で、どの公式を使うのか判断できません。授業の演習を一人で進められるようになりたいです。
+
+科目と困りごとを相談する
+フォーム送信だけで契約・支払いは確定しません。
+
+・ 01
+状況を送る
+科目・時期・困りごと。プランは未定でも構いません。
+
+・ 02
+対応可否と日程を確認
+内容を確認して返信し、必要な支援と条件をご案内します。
+
+・ 03
+希望する支援を、合意後に開始
+単発授業や体験など、ご希望に応じて内容・料金・日程を確認します。メール相談のみで終えても構いません。
+
+フォームでいただいた内容を確認し、事業用メールからご連絡します。
+
+入力前に短く相談したい方は
+Instagram DM またはメール
+
+本文内のリンク（同一ページ内へのリンクを含む）
+
+・https://economic-tutoring.pages.dev/
+
+・https://economic-tutoring.pages.dev/subjects#statistics
+
+・https://economic-tutoring.pages.dev/consultation/
+
+・https://economic-tutoring.pages.dev/statistics-exam/#support-scope
+
+・https://economic-tutoring.pages.dev/guides/university-statistics-study-order
+
+・https://economic-tutoring.pages.dev/pricing
+
+・https://economic-tutoring.pages.dev/economics-tutor
+
+・https://economic-tutoring.pages.dev/consultation/#trial-flow
+
+・https://docs.google.com/forms/d/e/1FAIpQLSd714ibyXkN88-IXnr0NBzbCdx7ZZmWE0qEH-Y8IXeAlNOZCw/viewform
+
+・https://www.instagram.com/economic_tutoring/
+
+・mailto:economic.tutoring.office@gmail.com?subject=%E3%80%90%E3%82%B5%E3%82%A4%E3%83%88%E7%9B%B8%E8%AB%87%E3%80%91%E5%8F%97%E8%AC%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&body=%E5%A4%A7%E5%AD%A6%E5%90%8D%E3%83%BB%E5%AD%A6%E9%83%A8%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E7%A7%91%E7%9B%AE%EF%BC%9A%0A%E8%A9%A6%E9%A8%93%E3%83%BB%E8%AA%B2%E9%A1%8C%E3%81%AE%E6%99%82%E6%9C%9F%EF%BC%9A%0A%E7%8F%BE%E5%9C%A8%E5%9B%B0%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%EF%BC%9A%0A%E7%9B%B8%E8%AB%87%E7%B5%8C%E8%B7%AF%EF%BC%9A%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88
+
+
+==================================================
+資料 21｜大学のミクロ・マクロ・統計・計量・経済数学｜対応科目｜economic_tutoring
 公式URL：https://economic-tutoring.pages.dev/subjects
 本文
 トップ ／ 対応科目
@@ -4937,6 +5058,7 @@ IS-LMのガイド →
 
 ・p値と帰無仮説の結論を逆に読む
 
+講義プリントから組み立てる、統計学の期末試験対策 →
 統計学の勉強順ガイド →
 
 04 / ECONOMETRICS計量経済学
@@ -5144,6 +5266,8 @@ Instagram DM またはメール
 
 ・https://economic-tutoring.pages.dev/guides/macro-is-lm-shifts
 
+・https://economic-tutoring.pages.dev/statistics-exam/
+
 ・https://economic-tutoring.pages.dev/guides/university-statistics-study-order
 
 ・https://economic-tutoring.pages.dev/guides/econometrics-regression-basics
@@ -5182,7 +5306,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 21｜利用案内・受講規約｜economic_tutoring
+資料 22｜利用案内・受講規約｜economic_tutoring
 公式URL：https://economic-tutoring.pages.dev/terms
 本文
 TERMS
@@ -5307,7 +5431,7 @@ TERMS
 
 
 ==================================================
-資料 22｜特定商取引法に基づく表記｜economic_tutoring
+資料 23｜特定商取引法に基づく表記｜economic_tutoring
 公式URL：https://economic-tutoring.pages.dev/tokusho
 本文
 LEGAL NOTICE
@@ -5375,7 +5499,7 @@ Instagram：@economic_tutoring
 
 
 ==================================================
-資料 23｜青山学院大学の入門経済数学｜関数・微分の学び直しと個別指導
+資料 24｜青山学院大学の入門経済数学｜関数・微分の学び直しと個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/aoyama-gakuin/economics-math/
 本文
 ホーム / 大学・科目別 / 青山学院大学
@@ -5780,7 +5904,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 24｜中央大学の基礎数学・経済数学｜微分と利潤最大化の学び直し
+資料 25｜中央大学の基礎数学・経済数学｜微分と利潤最大化の学び直し
 公式URL：https://economic-tutoring.pages.dev/universities/chuo/economics-math/
 本文
 ホーム / 大学・科目別 / 中央大学
@@ -6163,7 +6287,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 25｜同志社大学の経済数学Ⅰ・Ⅱ｜偏微分の前提から学び直す個別指導
+資料 26｜同志社大学の経済数学Ⅰ・Ⅱ｜偏微分の前提から学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/doshisha/economics-math/
 本文
 ホーム / 大学・科目別 / 同志社大学
@@ -6590,7 +6714,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 26｜学習院大学の経済数学｜予算制約・グラフから学び直す個別指導
+資料 27｜学習院大学の経済数学｜予算制約・グラフから学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/gakushuin/economics-math/
 本文
 ホーム / 大学・科目別 / 学習院大学
@@ -6926,7 +7050,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 27｜法政大学のビジネス数学入門B｜微分・確率の学び直しと個別指導
+資料 28｜法政大学のビジネス数学入門B｜微分・確率の学び直しと個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/hosei/economics-math/
 本文
 ホーム / 大学・科目別 / 法政大学
@@ -7344,7 +7468,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 28｜大学別の経済学・経済数学サポート｜早慶・上智ほか21大学
+資料 29｜大学別の経済学・経済数学サポート｜早慶・上智ほか21大学
 公式URL：https://economic-tutoring.pages.dev/universities/
 本文
 ホーム / 大学・科目別
@@ -8623,7 +8747,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 29｜関西大学の経済数学｜経済ツール入門からの復習と個別指導
+資料 30｜関西大学の経済数学｜経済ツール入門からの復習と個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/kansai/economics-math/
 本文
 ホーム / 大学・科目別 / 関西大学
@@ -9038,7 +9162,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 30｜慶應経済の数学概論・微分積分｜授業に合わせた経済数学サポート
+資料 31｜慶應経済の数学概論・微分積分｜授業に合わせた経済数学サポート
 公式URL：https://economic-tutoring.pages.dev/universities/keio/economics-math/
 本文
 ホーム / 大学・科目別 / 慶應義塾大学・経済数学
@@ -9641,7 +9765,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 31｜慶應義塾大学のマクロ経済学｜乗数効果・国民所得の個別指導
+資料 32｜慶應義塾大学のマクロ経済学｜乗数効果・国民所得の個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/keio/macroeconomics/
 本文
 ホーム / 大学・科目別 / 慶應義塾大学
@@ -10104,7 +10228,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 32｜慶應義塾大学のミクロ経済学｜消費者の選択・効用最大化の個別指導
+資料 33｜慶應義塾大学のミクロ経済学｜消費者の選択・効用最大化の個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/keio/microeconomics/
 本文
 ホーム / 大学・科目別 / 慶應義塾大学
@@ -10567,7 +10691,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 33｜近畿大学の経済数学Ⅰ・Ⅱ｜微分・積分と費用関数の学び直し
+資料 34｜近畿大学の経済数学Ⅰ・Ⅱ｜微分・積分と費用関数の学び直し
 公式URL：https://economic-tutoring.pages.dev/universities/kindai/economics-math/
 本文
 ホーム / 大学・科目別 / 近畿大学
@@ -10996,7 +11120,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 34｜駒澤大学の経済数学｜Σ・平均・ばらつきの学び直しと個別指導
+資料 35｜駒澤大学の経済数学｜Σ・平均・ばらつきの学び直しと個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/komazawa/economics-math/
 本文
 ホーム / 大学・科目別 / 駒澤大学
@@ -11414,7 +11538,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 35｜甲南大学の数学入門・経済数学｜連立方程式・行列の学び直し
+資料 36｜甲南大学の数学入門・経済数学｜連立方程式・行列の学び直し
 公式URL：https://economic-tutoring.pages.dev/universities/konan/economics-math/
 本文
 ホーム / 大学・科目別 / 甲南大学
@@ -11828,7 +11952,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 36｜関西学院大学の経済数学入門についていけない方へ｜economic_tutoring
+資料 37｜関西学院大学の経済数学入門についていけない方へ｜economic_tutoring
 公式URL：https://economic-tutoring.pages.dev/universities/kwansei-gakuin/economics-math/
 本文
 ホーム / 大学・科目別 / 関西学院大学
@@ -12238,7 +12362,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 37｜関西学院大学のマクロ経済学｜名目GDP・実質GDPを学び直す個別指導
+資料 38｜関西学院大学のマクロ経済学｜名目GDP・実質GDPを学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/kwansei-gakuin/macroeconomics/
 本文
 ホーム / 大学・科目別 / 関西学院大学
@@ -12660,7 +12784,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 38｜関西学院大学のミクロ経済学｜独占・限界収入を学び直す個別指導
+資料 39｜関西学院大学のミクロ経済学｜独占・限界収入を学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/kwansei-gakuin/microeconomics/
 本文
 ホーム / 大学・科目別 / 関西学院大学
@@ -13081,7 +13205,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 39｜京都産業大学の経済数学入門｜一次関数・損益分岐の学び直し
+資料 40｜京都産業大学の経済数学入門｜一次関数・損益分岐の学び直し
 公式URL：https://economic-tutoring.pages.dev/universities/kyoto-sangyo/economics-math/
 本文
 ホーム / 大学・科目別 / 京都産業大学
@@ -13505,7 +13629,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 40｜明治大学の数量経済分析｜割合・指数・数学の学び直しと個別指導
+資料 41｜明治大学の数量経済分析｜割合・指数・数学の学び直しと個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/meiji/economics-math/
 本文
 ホーム / 大学・科目別 / 明治大学
@@ -13869,7 +13993,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 41｜日本大学経済学部の数学・基礎ミクロ｜割合と弾力性の学び直し
+資料 42｜日本大学経済学部の数学・基礎ミクロ｜割合と弾力性の学び直し
 公式URL：https://economic-tutoring.pages.dev/universities/nihon/economics-math/
 本文
 ホーム / 大学・科目別 / 日本大学
@@ -14310,7 +14434,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 42｜立教大学の経済数学入門｜行列・微分の学び直しと個別指導
+資料 43｜立教大学の経済数学入門｜行列・微分の学び直しと個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/rikkyo/economics-math/
 本文
 ホーム / 大学・科目別 / 立教大学
@@ -14707,7 +14831,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 43｜立教大学のマクロ経済学｜失業率・労働力人口を学び直す個別指導
+資料 44｜立教大学のマクロ経済学｜失業率・労働力人口を学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/rikkyo/macroeconomics/
 本文
 ホーム / 大学・科目別 / 立教大学
@@ -15110,7 +15234,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 44｜立教大学のミクロ経済学｜外部性・市場の失敗を学び直す個別指導
+資料 45｜立教大学のミクロ経済学｜外部性・市場の失敗を学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/rikkyo/microeconomics/
 本文
 ホーム / 大学・科目別 / 立教大学
@@ -15513,7 +15637,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 45｜立命館大学の経済数学｜高校数学の前提からの復習と個別指導
+資料 46｜立命館大学の経済数学｜高校数学の前提からの復習と個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/ritsumeikan/economics-math/
 本文
 ホーム / 大学・科目別 / 立命館大学
@@ -15910,7 +16034,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 46｜龍谷大学の経済数学｜平均費用・限界費用の違いから学び直す
+資料 47｜龍谷大学の経済数学｜平均費用・限界費用の違いから学び直す
 公式URL：https://economic-tutoring.pages.dev/universities/ryukoku/economics-math/
 本文
 ホーム / 大学・科目別 / 龍谷大学
@@ -16313,7 +16437,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 47｜専修大学のミクロ経済学入門｜需要供給の計算・グラフの学び直し
+資料 48｜専修大学のミクロ経済学入門｜需要供給の計算・グラフの学び直し
 公式URL：https://economic-tutoring.pages.dev/universities/senshu/economics-math/
 本文
 ホーム / 大学・科目別 / 専修大学
@@ -16724,7 +16848,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 48｜上智大学の経済数学・経済数学解析が分からない方へ｜economic_tutoring
+資料 49｜上智大学の経済数学・経済数学解析が分からない方へ｜economic_tutoring
 公式URL：https://economic-tutoring.pages.dev/universities/sophia/economics-math/
 本文
 ホーム / 大学・科目別 / 上智大学
@@ -17143,7 +17267,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 49｜上智大学のマクロ経済学｜IS-LM・金融政策の学び直しと個別指導
+資料 50｜上智大学のマクロ経済学｜IS-LM・金融政策の学び直しと個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/sophia/macroeconomics/
 本文
 ホーム / 大学・科目別 / 上智大学
@@ -17577,7 +17701,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 50｜上智大学のミクロ経済学｜税の負担・需要供給から学び直す個別指導
+資料 51｜上智大学のミクロ経済学｜税の負担・需要供給から学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/sophia/microeconomics/
 本文
 ホーム / 大学・科目別 / 上智大学
@@ -18010,7 +18134,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 51｜東洋大学の経済学の数学入門｜金利・現在価値から学び直す
+資料 52｜東洋大学の経済学の数学入門｜金利・現在価値から学び直す
 公式URL：https://economic-tutoring.pages.dev/universities/toyo/economics-math/
 本文
 ホーム / 大学・科目別 / 東洋大学
@@ -18420,7 +18544,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 52｜早稲田大学のマクロ経済学｜GDP・付加価値から学び直す個別指導
+資料 53｜早稲田大学のマクロ経済学｜GDP・付加価値から学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/waseda/macroeconomics/
 本文
 ホーム / 大学・科目別 / 早稲田大学
@@ -18852,7 +18976,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 53｜早稲田大学のミクロ経済学｜需要曲線・市場均衡から学び直す個別指導
+資料 54｜早稲田大学のミクロ経済学｜需要曲線・市場均衡から学び直す個別指導
 公式URL：https://economic-tutoring.pages.dev/universities/waseda/microeconomics/
 本文
 ホーム / 大学・科目別 / 早稲田大学
@@ -19285,7 +19409,7 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 54｜受講者専用学習環境・月4回・学習確認コース｜economic_tutoring
+資料 55｜受講者専用学習環境・月4回・学習確認コース｜economic_tutoring
 公式URL：https://economic-tutoring.pages.dev/web-learning
 本文
 トップ ／ 学習環境
