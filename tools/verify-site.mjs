@@ -6,6 +6,7 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {renderComponents} from './site-templates.mjs';
 import {siteFiles,entryPages} from './site-files.mjs';
+import {verifyPreclass,verifyOfferSources,verifyAIAndParents} from './verify-current-offers.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const baseline=process.argv[2] || 'HEAD';
 const priceDraft=process.argv.includes("--allow-new-client-price-draft");
@@ -136,7 +137,7 @@ for (const file of editorialPages) {
  check(!!html, file+': missing editorial page');
  if(file==='before-university/index.html') {
   check(html.includes('noindex,nofollow'),file+': draft must remain noindex');
-  check(html.includes('未確定'),file+': undecided terms missing');
+  try {verifyPreclass(html);} catch(error) {issues.push(file+': '+error.message);}
   check(!urls.includes('https://economic-tutoring.pages.dev/before-university/'),file+': draft in sitemap');
  } else check(urls.includes('https://economic-tutoring.pages.dev/'+file.replace(/index\.html$/,'')),file+': missing sitemap entry');
 }
@@ -159,6 +160,9 @@ for(const f of entryPages) {
 }
 check(pages.get('parents/index.html')?.includes('本人が同意した相手・情報・範囲に限って'),'parent consent boundary missing');
 const movedProof=s=>s.match(/<article class="proof-preview"[\s\S]*?<\/article>/)?.[0];
+for(const contract of [verifyOfferSources,verifyAIAndParents]) {
+ try {contract(read);} catch(error) {issues.push('current offers: '+error.message);}
+}
 check(movedProof(pages.get('learning-notes/product-rule/index.html'))===movedProof(previous(baselineFiles.has('learning-notes/product-rule/index.html') ? 'learning-notes/product-rule/index.html' : 'approach/index.html')), 'migrated proof differs from approved original');
 const result={ok:issues.length===0,baseline,pages:files.length,staticComponents:componentCount,localLinksChecked:linkCount,jsonLdBlocks:jsonCount,preservedGuideArticles:guideCount,updatedGuideArticles:updatedGuideCount,completeProducts:Object.keys(config.products).length,sitemapUrls:urls.length,issues,browserVisualQA:'Not run: not requested',checkedAt:new Date().toISOString()};
 console.log(JSON.stringify(result,null,2));

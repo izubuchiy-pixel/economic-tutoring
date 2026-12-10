@@ -1,19 +1,21 @@
 {
   "status": "GENERATED_PUBLIC_INFORMATION_SNAPSHOT",
-  "generated_at_jst": "2026-12-03T18:59:14.961939+09:00",
-  "source_base_commit": "fa2e0e34ad6776bd42190ae5737719d58af8ff06",
+  "generated_at_jst": "2026-12-10T18:53:29.626570+09:00",
+  "source_base_commit": "310c010d5c3ec41c2b3c688036cc3e4897999251",
   "page_count": 54,
   "guide_count": 9,
   "product_count": 7,
+  "product_count_scope": "site-config.js products only; the public pricing comparison also includes exam-intensive support",
+  "selection_summary_source": "pricing.html#exam-options",
   "config_sha256": "b344f2adfb60f50aa1aa7ecbe8a879aca1eab6842443f60ded76433ca2a34631",
   "pack_file": "economic-tutoring-ai-information.txt",
-  "pack_sha256": "448e5d16a3142fe26b4466206974bde875401c9e6bde9c245255fc238d6f1bea",
-  "pack_bytes": 977105,
+  "pack_sha256": "fff27d327776ad58ca9887e4efd4a0e8cbe1053db4fd2194c5f7da7bc3d75073",
+  "pack_bytes": 982449,
   "sns_changed": false,
   "excluded_pages": [
     "404.html (error navigation)",
     "ai/index.html (download instructions)",
-    "before-university/index.html (unconfirmed draft)"
+    "before-university/index.html (course introduction; applications closed)"
   ],
   "scope": "Official public HTML main text, body links, public service configuration, owner-confirmed lesson clarifications",
   "limitations": [
@@ -35,8 +37,8 @@
       "file": "consultation/index.html",
       "url": "https://economic-tutoring.pages.dev/consultation/",
       "title": "ご相談・初回体験｜Economic Tutoring",
-      "html_sha256": "e6ce6c775683f2be6458e13c6013d32d8646b87d9ae75ac668a01eea81b35c79",
-      "text_sha256": "f966e43461d871f9026546156b56bc3c4088727211a53048e24d1991758d4883"
+      "html_sha256": "1d043edc2ecd7d2b476152f132856a4ae4f8ddecdd1049fbcc5c5c446280a624",
+      "text_sha256": "43f561e67b2805d2425614d16ca5393ebf0a5281a948c34244629a1fe796551e"
     },
     {
       "file": "economics-tutor.html",
@@ -119,8 +121,8 @@
       "file": "index.html",
       "url": "https://economic-tutoring.pages.dev/",
       "title": "大学の経済学・統計学専門オンライン個別指導｜economic_tutoring",
-      "html_sha256": "860b0e3738fec8dbcb88af36d52c8b44890d0178785940f7ca1159bb1f6de9e8",
-      "text_sha256": "81e8a666bbc7cd293ee382f3dfb4b5d939fabf562576b085929559046916a085"
+      "html_sha256": "e021e31083d3fe2e685e2cb7ae52bc285277d861ca5978c0ad566a98344f984a",
+      "text_sha256": "f7433d8a01b8f544d3ce4fa90dd5e38d33646f9011a674e867db0dac5b7143ec"
     },
     {
       "file": "instagram/index.html",
@@ -140,15 +142,15 @@
       "file": "parents/index.html",
       "url": "https://economic-tutoring.pages.dev/parents/",
       "title": "大学の経済学・数学で困るお子さまの保護者へ｜economic_tutoring",
-      "html_sha256": "127cee3f8873964e3ee8f4ced1154df0866b59340c440bdbf91d76fdc0e13b77",
-      "text_sha256": "6f414ba58b9806a7db0dec2adae8f65f2be61bbf880f6c6d03d1a4109762b808"
+      "html_sha256": "de882829fcfe8919900db7ab9b6a3923d3dbd45be2a228163a7bfcede5529a15",
+      "text_sha256": "de3bf17cd3000078e2a587211e415b812da2dfb9bc16b18e55c5cd5a220d09a0"
     },
     {
       "file": "pricing.html",
       "url": "https://economic-tutoring.pages.dev/pricing",
       "title": "料金・サービス｜単発・伴走・学習確認｜economic_tutoring",
-      "html_sha256": "05c16e29daac058d1e76e3fdb02065639fca26de4c86fe57cd64e4562c3c8cc0",
-      "text_sha256": "4bbe998e9a5b2762ce99e966c9dbf7b963dc5f46a826acd40ff3744e08a34c9d"
+      "html_sha256": "6eb2b6fdb1d5e0677186f4ce57a0801899f173fa092098343ed0967c7f4b8d0e",
+      "text_sha256": "12d6f96378dbb280737064d9e3bed6f329444564cad00d24bb5d3ed6cdea7f25"
     },
     {
       "file": "privacy.html",
