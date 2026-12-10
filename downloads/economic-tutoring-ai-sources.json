@@ -1,16 +1,16 @@
 {
   "status": "GENERATED_PUBLIC_INFORMATION_SNAPSHOT",
-  "generated_at_jst": "2026-12-10T18:53:29.626570+09:00",
-  "source_base_commit": "310c010d5c3ec41c2b3c688036cc3e4897999251",
-  "page_count": 54,
+  "generated_at_jst": "2026-12-11T07:52:03.620479+09:00",
+  "source_base_commit": "755faadaa7b82d95d96c4449dd9faebfbccf2cee",
+  "page_count": 55,
   "guide_count": 9,
   "product_count": 7,
   "product_count_scope": "site-config.js products only; the public pricing comparison also includes exam-intensive support",
   "selection_summary_source": "pricing.html#exam-options",
   "config_sha256": "b344f2adfb60f50aa1aa7ecbe8a879aca1eab6842443f60ded76433ca2a34631",
   "pack_file": "economic-tutoring-ai-information.txt",
-  "pack_sha256": "fff27d327776ad58ca9887e4efd4a0e8cbe1053db4fd2194c5f7da7bc3d75073",
-  "pack_bytes": 982449,
+  "pack_sha256": "d4bf95e980cca91749485947b9eff6deb5d3fdd1891e8b817faa14258c281eb8",
+  "pack_bytes": 988679,
   "sns_changed": false,
   "excluded_pages": [
     "404.html (error navigation)",
@@ -43,9 +43,9 @@
     {
       "file": "economics-tutor.html",
       "url": "https://economic-tutoring.pages.dev/economics-tutor",
-      "title": "大学生の経済学塾・オンライン家庭教師｜授業・単位対策｜economic_tutoring",
-      "html_sha256": "5af4591c38c744bec3fa7faa85e2e98864fc550e3f03dbcc2feea03a36378bbf",
-      "text_sha256": "96873cd5225f518b78119ed2bcd1183ac3b18d0e64876e9c2f6dfdfefbc7cf87"
+      "title": "大学生の経済学家庭教師・経済数学の個別指導｜料金と相談｜ET",
+      "html_sha256": "e4fcab77cc3bd05c8d85b2daeb49fb4b9e73115ff95cfdbdebc83713c861cca9",
+      "text_sha256": "faa53c0368b0267ea23ce0eeb0b96188bb5db4649e1575cb383a3182f60f4fde"
     },
     {
       "file": "guides/econometrics-regression-basics.html",
@@ -114,15 +114,15 @@
       "file": "guides/university-statistics-study-order.html",
       "url": "https://economic-tutoring.pages.dev/guides/university-statistics-study-order",
       "title": "標準偏差と標準誤差の違い｜大学統計学がわからないとき｜economic_tutoring",
-      "html_sha256": "2e9e0b5916fbadddbb4c3ef4abfb3415505816114eb756dc5732277ea992b592",
-      "text_sha256": "72949e223e96dd7145f0554a5b976e5403621c258a5b9863378fb6728854cdf1"
+      "html_sha256": "2235314b775436704fe3f4ea441d356d2b72f7a5aa53e6b377734320c28aa590",
+      "text_sha256": "2a5fe9c2afed368d5f20d73136000559ba5449c0527771b025972652ff0962bd"
     },
     {
       "file": "index.html",
       "url": "https://economic-tutoring.pages.dev/",
-      "title": "大学の経済学・統計学専門オンライン個別指導｜economic_tutoring",
-      "html_sha256": "e021e31083d3fe2e685e2cb7ae52bc285277d861ca5978c0ad566a98344f984a",
-      "text_sha256": "f7433d8a01b8f544d3ce4fa90dd5e38d33646f9011a674e867db0dac5b7143ec"
+      "title": "大学生の経済学・統計学・経済数学｜オンライン家庭教師・個別指導｜ET",
+      "html_sha256": "12701fac67d83bf74197e6007845dc566722834309f68afbdcf0d40f047e26a6",
+      "text_sha256": "b7ad9468674d830a8280bc8e3f0f4fcc69a6dfd6bc7b961f578e138e720abb82"
     },
     {
       "file": "instagram/index.html",
@@ -160,11 +160,18 @@
       "text_sha256": "3cc7bb7ebb24ef7e351131f037265e683ca7a5154f5f01c01af7b3f638e4d4ea"
     },
     {
+      "file": "statistics-exam/index.html",
+      "url": "https://economic-tutoring.pages.dev/statistics-exam/",
+      "title": "大学の統計学・期末試験対策｜必修・再履修のオンライン個別指導｜ET",
+      "html_sha256": "229e766e89be5951109d7b636992d208119260fa8906f50f1b060b9a6448fae9",
+      "text_sha256": "24af9c0e97bf58a3a663df89ea14babba04077b92d88f165cb45bb262da4adc7"
+    },
+    {
       "file": "subjects.html",
       "url": "https://economic-tutoring.pages.dev/subjects",
       "title": "大学のミクロ・マクロ・統計・計量・経済数学｜対応科目｜economic_tutoring",
-      "html_sha256": "74b16d7e04f6f9753ba62243f17429654c0f514985d9d90ee41236d2e2e92666",
-      "text_sha256": "79164e44c4a7ac797339817a14bc9b5d9b0dddef1bb350864bede8f6f6cb5142"
+      "html_sha256": "3ee1b0f59a1c8bb0287a7db910a251ba2b4bede48a4ce41c9dc2347dc4912a1a",
+      "text_sha256": "28be5d256a7ff6b1b8672d13d19d81f4d4d7dfe52fbb3dd4bc09362fb7e9f91b"
     },
     {
       "file": "terms.html",
