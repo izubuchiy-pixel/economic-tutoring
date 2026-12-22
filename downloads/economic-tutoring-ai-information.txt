@@ -1,5 +1,5 @@
 Economic Tutoring｜自分のAIに渡す公開情報パック
-作成日時：2026-12-22T13:31:20+09:00（日本時間）
+作成日時：2026-12-22T13:58:27+09:00（日本時間）
 対象：公式HPで公開しているサービス情報・教材本文・大学別案内・利用条件と、今回運営者が確認した授業案内。
 公式の公開案内を、ご自身のAIで確認するための資料です。料金・サービスの変更ではありません。
 
@@ -236,7 +236,7 @@ Instagram：https://www.instagram.com/economic_tutoring/
 07. ナッシュ均衡の求め方｜最適反応と混合戦略のつまずき｜economic_tutoring
     https://economic-tutoring.pages.dev/guides/game-theory-nash-equilibrium
 
-08. 大学の経済学・統計学 学習ガイド｜economic_tutoring
+08. 大学の経済学・統計学が難しいとき｜勉強法・単位対策の無料ガイド｜ET
     https://economic-tutoring.pages.dev/guides/
 
 09. IS-LM分析がわからない｜曲線上の移動とシフトの違い｜economic_tutoringIS曲線とLM曲線の交点
@@ -612,9 +612,9 @@ ECONOMICS ONLINE TUTORING
 
 校舎へ通う集団塾ではなく、ミクロ・マクロ経済学、統計学、計量経済学、経済数学を扱う1対1のオンライン指導です。講義資料・指定教材・試験範囲に合わせます。
 
-無料でメール相談する対応科目を見る
+無料相談フォームへ対応科目を見る
 
-メール相談は無料です。これから継続的な受講を検討する方の初回相談・体験は60分3,000円（税込）の有料サービスです。単発・短期の申込みに体験は必須ではありません。フォーム送信だけで契約・支払いは確定しません。
+フォームでのご相談は無料です。返信はメールでお送りします。これから継続的な受講を検討する方の初回相談・体験は60分3,000円（税込）の有料サービスです。単発・短期の申込みに体験は必須ではありません。フォーム送信だけで契約・支払いは確定しません。
 
 WHY SPECIALIZED SUPPORT
 
@@ -622,6 +622,8 @@ WHY SPECIALIZED SUPPORT
 授業内容は同じではない。
 
 担当教員・教材・数式の使い方・試験形式が違うため、一律のカリキュラムではなく、いま受けている授業を先に確認します。
+
+経済学が難しい・単位が不安な方へ：無料の勉強法ガイド →
 
 ・講義資料と評価方法授業で何が求められているかを確認。
 
@@ -641,8 +643,8 @@ FOR STUDENTS & PARENTS
 
 ・単発か継続かは相談後に判断
 
-必要な支援は、
-3つに整理できます。
+受け方は、
+2つから選べます。
 
 塾・家庭教師・個別指導という呼び方より、どこまで支援が必要かで選びます。
 
@@ -651,7 +653,7 @@ FOR STUDENTS & PARENTS
 
 その回の疑問、または試験前3回の集中対策。
 6,600円〜→ 02
-授業あり伴走個別授業＋進捗管理
+授業＋学習サポート個別授業＋進捗管理
 
 専用学習環境で授業外の課題・提出・質問も次回へつなげます。
 月額29,800円〜→
@@ -746,6 +748,8 @@ Instagram DM またはメール
 ・https://docs.google.com/forms/d/e/1FAIpQLSd714ibyXkN88-IXnr0NBzbCdx7ZZmWE0qEH-Y8IXeAlNOZCw/viewform
 
 ・https://economic-tutoring.pages.dev/subjects
+
+・https://economic-tutoring.pages.dev/guides/#unit-anxiety
 
 ・https://economic-tutoring.pages.dev/pricing#single
 
@@ -1992,18 +1996,61 @@ Instagram DM またはメール
 
 
 ==================================================
-資料 08｜大学の経済学・統計学 学習ガイド｜economic_tutoring
+資料 08｜大学の経済学・統計学が難しいとき｜勉強法・単位対策の無料ガイド｜ET
 公式URL：https://economic-tutoring.pages.dev/guides/
 本文
 トップ ／ 学習ガイド
 
 LEARNING GUIDES
 
-授業のつまずきをほどく、
-9つの学習ガイド。
+大学の経済学・統計学が難しいとき、
+どこから勉強すればいい？
 
-公式だけを並べず、直感・条件・計算・結果の解釈を同じ例の中でつなぎます。登録不要・無料で、例題の答えと理由まで読めます。
-困りごとから選ぶ数学・統計・計量ミクロ・マクロ
+公式だけを並べず、直感・条件・計算・結果の解釈を同じ例の中でつなぎます。登録不要・無料で、例題の答えと理由まで読めます。数学が苦手な文系の方、期末試験や単位が不安な方も、今の授業に合わせて必要な箇所から始めましょう。
+単位が不安なとき科目別の勉強法困りごとから選ぶ数学・統計・計量ミクロ・マクロ
+
+期末試験・単位が不安なとき、何から勉強する？
+
+最初から教科書をすべて読み直す必要はありません。試験日、出題範囲、成績評価の比率をシラバスや講義資料で確認し、残り時間に合わせて優先単元を決めます。
+
+・範囲と評価方法を確認講義ごとの例題や演習を見て、出題形式・配点が公表されていれば確認する。
+
+・解説を閉じて1問解く何を求め、どの式を使い、途中式まで一人で書けるかを確かめる。
+
+・止まった一段前に戻る式変形、グラフ、定義など、解けなかった理由を一つずつ埋め、同じ種類の問題をもう一度解く。
+
+再履修の場合も、前の成績だけで判断せず、今の担当教員・授業範囲・評価方法を確認しましょう。単位取得を保証するものではありません。
+試験範囲や勉強の進め方を無料相談フォームで相談する →
+
+科目ごとに、難しいところは違う。
+
+まずは、今習っている内容を一つ選んでください。まだ習っていない単元は飛ばして構いません。
+
+ミクロ経済学が難しい・わからない
+
+予算100円、財Xが20円、財Yが10円なら制約式は20x+10y≤100。買える組み合わせと、満足度が最大の組み合わせは別です。予算制約、効用、最適化の順に整理しましょう。
+限界効用・無差別曲線・接点条件へ →
+
+マクロ経済学が難しい・わからない
+
+GDPなどの定義、モデルの前提、均衡条件、政策による変化を分けます。例えば単純な財市場モデルで政府支出を増やした場合の効果を式と図で確かめます。
+IS-LMと政策の考え方へ →
+
+文系だけど大学の統計学がわからない
+
+経済学部・経営学部だけでなく、心理学などで統計を学ぶ方も。まずデータの平均とばらつきを読み、標本平均のばらつきと区別して、信頼区間・仮説検定へつなげます。
+統計学を基礎から復習 →
+大学統計学の期末試験・再履修対策 →
+
+経済数学が難しい・数学が苦手
+
+まず式へ代入できるか、次に方程式を解けるか。費用C(q)=q²+4ならq=3で費用は13です。そこから微分で変化率を読み、利潤最大化へつなげます。
+式変形・微分・最適化の勉強順へ →
+
+計量経済学が難しい・回帰分析がわからない
+
+推定式ŷ=2+3xならxが1増えると予測値は3増えます。ただし、原因と結果まで断定できるわけではありません。係数の計算、解釈、推定の限界を分けましょう。
+回帰分析の基礎へ →
 
 読む場所に迷ったら
 
@@ -2136,29 +2183,37 @@ Instagram DM またはメール
 
 ・https://economic-tutoring.pages.dev/
 
+・https://economic-tutoring.pages.dev/guides/#unit-anxiety
+
+・https://economic-tutoring.pages.dev/guides/#subject-study
+
 ・https://economic-tutoring.pages.dev/guides/#learning-start
 
 ・https://economic-tutoring.pages.dev/guides/#math-statistics
 
 ・https://economic-tutoring.pages.dev/guides/#micro-macro
 
+・https://economic-tutoring.pages.dev/consultation/
+
+・https://economic-tutoring.pages.dev/guides/micro-marginal-rate-substitution
+
+・https://economic-tutoring.pages.dev/guides/macro-is-lm-shifts
+
+・https://economic-tutoring.pages.dev/guides/university-statistics-study-order
+
+・https://economic-tutoring.pages.dev/statistics-exam/
+
+・https://economic-tutoring.pages.dev/guides/economics-math-basics
+
+・https://economic-tutoring.pages.dev/guides/econometrics-regression-basics
+
 ・https://economic-tutoring.pages.dev/guides/economics-math-basics#foundations
 
 ・https://economic-tutoring.pages.dev/guides/economics-math-basics#self-check
 
-・https://economic-tutoring.pages.dev/guides/university-statistics-study-order
-
-・https://economic-tutoring.pages.dev/guides/macro-is-lm-shifts
-
-・https://economic-tutoring.pages.dev/guides/economics-math-basics
-
 ・https://economic-tutoring.pages.dev/guides/matrix-linear-equations
 
 ・https://economic-tutoring.pages.dev/guides/epsilon-delta-definition
-
-・https://economic-tutoring.pages.dev/guides/econometrics-regression-basics
-
-・https://economic-tutoring.pages.dev/guides/micro-marginal-rate-substitution
 
 ・https://economic-tutoring.pages.dev/guides/game-theory-nash-equilibrium
 

@@ -1,6 +1,6 @@
 {
   "status": "GENERATED_PUBLIC_INFORMATION_SNAPSHOT",
-  "generated_at_jst": "2026-12-22T13:31:20.690359+09:00",
+  "generated_at_jst": "2026-12-22T13:58:27.036663+09:00",
   "source_base_commit": "0bbe701da2ba45f374a428110a5baff74a5554f8",
   "page_count": 55,
   "guide_count": 9,
@@ -9,8 +9,8 @@
   "selection_summary_source": "pricing.html#exam-options",
   "config_sha256": "a56749e850e30b8ec59634dedf40a3b4823fd00450915e7e9bf8993f22f21587",
   "pack_file": "economic-tutoring-ai-information.txt",
-  "pack_sha256": "2a8b4c685d08be2189b10f654bb956c31250ed7d43c9e3685adba52acd9e2f8a",
-  "pack_bytes": 977091,
+  "pack_sha256": "4a32571d8ec548a2bdb378efb44964086b20248efa34d1fde1a038538e36e120",
+  "pack_bytes": 980570,
   "sns_changed": false,
   "excluded_pages": [
     "404.html (error navigation)",
@@ -44,8 +44,8 @@
       "file": "economics-tutor.html",
       "url": "https://economic-tutoring.pages.dev/economics-tutor",
       "title": "大学生の経済学家庭教師・経済数学の個別指導｜料金と相談｜ET",
-      "html_sha256": "465d54f82747a065cc85aaef71aa5b40e7338e530b838010f92ce996201e32cc",
-      "text_sha256": "eebd1ef7465dff903cb56ce2c66e150ff0547e6b2fda9c89c5a8a6c64427928a"
+      "html_sha256": "01288653b4035221df77e68e2bd342854aaa8d93d3942381c75316ade7912024",
+      "text_sha256": "2ff899b6cfcf6c25957e616f33a0fe46dcb3e312a1eed270f82f0d9196013897"
     },
     {
       "file": "guides/econometrics-regression-basics.html",
@@ -78,9 +78,9 @@
     {
       "file": "guides/index.html",
       "url": "https://economic-tutoring.pages.dev/guides/",
-      "title": "大学の経済学・統計学 学習ガイド｜economic_tutoring",
-      "html_sha256": "eecb9d9a970781ba87708f3250f8081d200ffee01006de9ca7604072ff8a67b8",
-      "text_sha256": "f571bd0eb28e967cc493e39f4a2ddfa24af9339e97121d3f793aee6d31084f74"
+      "title": "大学の経済学・統計学が難しいとき｜勉強法・単位対策の無料ガイド｜ET",
+      "html_sha256": "54bfd7a6735b7cf0cd65c02186d39c6451c978938f2d597b5335aaccaef2eb5e",
+      "text_sha256": "b89e1a2e8b40d912d133243f918008bbfca639b3e4bc1ad7ba5e9bb37d05c3c9"
     },
     {
       "file": "guides/macro-is-lm-shifts.html",
