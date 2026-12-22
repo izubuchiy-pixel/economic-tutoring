@@ -66,6 +66,7 @@ for(const [file,html] of pages) {
        if (file === 'web-learning.html' && block['@graph']) block['@graph'] = block['@graph'].filter(x=>x.name !== '月4回・学習確認コース');
        if (file === 'index.html' || file === 'economics-tutor.html') for (const n of block['@graph'] || []) if (Array.isArray(n.serviceType)) n.serviceType = n.serviceType.filter(v=>v !== '授業なしの月4回・学習確認コース');
      }
+     if (file === 'economics-tutor.html') for (const block of before) for (const item of block['@graph'] || []) if (item['@type'] === 'FAQPage') item.mainEntity = item.mainEntity.filter(q=>q.name!=='授業を受けないコースもありますか？');
      assert.deepEqual(after,before);
    } else check(json(html).length>0,file+': JSON-LD missing');
    jsonCount+=json(html).length;
@@ -124,6 +125,17 @@ for(const f of ['site-config.js','robots.txt','_redirects']) {
    before.trialCampaign={id:'autumn-2026',name:'秋学期スタートキャンペーン',applicationStartsAt:'2026-09-28T00:00:00+09:00',applicationEndsAt:'2026-10-15T00:00:00+09:00',sessionStart:'2026-10-01',sessionDeadline:'2026-10-20',sessionLabel:'2026年10月1日〜20日（日本時間）',applicationLabel:'2026年9月28日〜10月14日（日本時間）',price:0,maxParticipants:6};
    before.cta.primary='初回相談・体験の条件を確認して申し込む';
    try {assert.deepEqual(after,before);} catch(e) {issues.push('site-config.js: unapproved campaign/product change '+e.message);}
+   continue;
+ }
+ if (f==='site-config.js') {
+   const oldConfig={window:{}};
+   vm.runInNewContext(previous(f),oldConfig);
+   const actualConfig={window:{}};
+   vm.runInNewContext(read(f),actualConfig);
+   const a=JSON.parse(JSON.stringify(oldConfig.window));
+   const b=JSON.parse(JSON.stringify(actualConfig.window));
+   for (const value of Object.values(a)) if (value.products) delete value.products.quizService;
+   try {assert.deepEqual(b,a);} catch(e) {issues.push('site-config.js: non-retired configuration changed '+e.message);}
    continue;
  }
  if(fs.existsSync(path.join(root,f))) check(read(f)===previous(f),f+': changed');

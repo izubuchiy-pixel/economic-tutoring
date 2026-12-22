@@ -1,16 +1,16 @@
 {
   "status": "GENERATED_PUBLIC_INFORMATION_SNAPSHOT",
-  "generated_at_jst": "2026-12-22T13:11:54.081313+09:00",
-  "source_base_commit": "2a4fc9d98fa35e1163002e0a1addc7edb0333db4",
+  "generated_at_jst": "2026-12-22T13:18:36.538021+09:00",
+  "source_base_commit": "0bbe701da2ba45f374a428110a5baff74a5554f8",
   "page_count": 55,
   "guide_count": 9,
   "product_count": 6,
-  "product_count_scope": "Current intake offers; the legacy quiz service data remains available to existing operations only",
+  "product_count_scope": "Current public intake offers",
   "selection_summary_source": "pricing.html#exam-options",
-  "config_sha256": "b344f2adfb60f50aa1aa7ecbe8a879aca1eab6842443f60ded76433ca2a34631",
+  "config_sha256": "a56749e850e30b8ec59634dedf40a3b4823fd00450915e7e9bf8993f22f21587",
   "pack_file": "economic-tutoring-ai-information.txt",
-  "pack_sha256": "6e9b1fc02d6e554a7b426fa400bbe4a726089072874fc8da310209c91e96deaa",
-  "pack_bytes": 979947,
+  "pack_sha256": "1b049541491c8d23513f522f36fdc4a59fc393343dd546a8456c484487e954a6",
+  "pack_bytes": 977152,
   "sns_changed": false,
   "excluded_pages": [
     "404.html (error navigation)",
@@ -44,8 +44,8 @@
       "file": "economics-tutor.html",
       "url": "https://economic-tutoring.pages.dev/economics-tutor",
       "title": "大学生の経済学家庭教師・経済数学の個別指導｜料金と相談｜ET",
-      "html_sha256": "832b527f18041ade8338144541dcf8d35d08e1c053cc212fabfa985d637caee5",
-      "text_sha256": "7eefd66067d58c98acebbc3d070b127a67d6a54943c7719e8986240c22cdcfe0"
+      "html_sha256": "465d54f82747a065cc85aaef71aa5b40e7338e530b838010f92ce996201e32cc",
+      "text_sha256": "eebd1ef7465dff903cb56ce2c66e150ff0547e6b2fda9c89c5a8a6c64427928a"
     },
     {
       "file": "guides/econometrics-regression-basics.html",
@@ -128,8 +128,8 @@
       "file": "instagram/index.html",
       "url": "https://economic-tutoring.pages.dev/instagram/",
       "title": "Instagramからご覧の方へ｜economic_tutoring",
-      "html_sha256": "cd405268e8edcb9ed0a6fbf1342811eb554182ec0d9ad3b9e4bc80ace807c200",
-      "text_sha256": "1e18d0ec893afbbce9cf321124795116c16fa10544f83713ea149d9804351fec"
+      "html_sha256": "d48495d28df01253a604b36caed1241f3a9f00d060a65e0974c8458a582cbf50",
+      "text_sha256": "f2219dd44601072250b4796f12c147b78a506a0640c4c3e6841d9d368f3e3066"
     },
     {
       "file": "learning-notes/product-rule/index.html",
@@ -142,15 +142,15 @@
       "file": "parents/index.html",
       "url": "https://economic-tutoring.pages.dev/parents/",
       "title": "大学の経済学・数学で困るお子さまの保護者へ｜economic_tutoring",
-      "html_sha256": "a099936428a521e7efc52d3d3c501462c4fe4ca53e33cd80a047c01a27242988",
-      "text_sha256": "f80962a9ca22f971e829da38b928d08d6a8cd4eaf66818421fce7d4bea89cef2"
+      "html_sha256": "b3c4544b339a4b00e9f5bc005270d0c434748c45c2b12b8aab08755f7182d82e",
+      "text_sha256": "857b35d4f53261c279b0423c3a7c846800131a8b60cacef2e7153adbed944191"
     },
     {
       "file": "pricing.html",
       "url": "https://economic-tutoring.pages.dev/pricing",
       "title": "料金｜単発・試験前3回・月額の個別指導｜economic_tutoring",
-      "html_sha256": "17c46f516e55e12a08ab0eecae3b1c16b7ada35ee4e813aecba9a3e761828632",
-      "text_sha256": "96222c10a6c5343c359decbaf4bdc5a848bc4fffdb3ab86d538c19dc2bed0b9b"
+      "html_sha256": "fb431d126e0a451e3910e7f09e8c842e7bb8b21aa23cdb195872954e90ee8e34",
+      "text_sha256": "bde19818c491527d550767da55adfbe21060187e79ee38eb6e645b0b281ea512"
     },
     {
       "file": "privacy.html",
@@ -177,15 +177,15 @@
       "file": "terms.html",
       "url": "https://economic-tutoring.pages.dev/terms",
       "title": "利用案内・受講規約｜economic_tutoring",
-      "html_sha256": "249e2432e8fe9d6b834e9101c8f0bf4b4018dfe95e0ffbbd00b1f822b3a81705",
-      "text_sha256": "2714d5a27bd5cffd7ed50a8f14d5300daff49ab22e9b9976b73b2d946058c994"
+      "html_sha256": "73ba1af0361ebcc2e87b5ea48f238a8b28104e2edf1404a33ac75713706f0b0a",
+      "text_sha256": "d1181460c52b9c078e53ba54033387a6f3f3fd527ddc8a82ea886f5dd95c57dc"
     },
     {
       "file": "tokusho.html",
       "url": "https://economic-tutoring.pages.dev/tokusho",
       "title": "特定商取引法に基づく表記｜economic_tutoring",
-      "html_sha256": "819658c4340e762f60d0f271925e51bcddb12cbdbe351c23902edb05d755fb2b",
-      "text_sha256": "2cab8c9d87de402928146c5d52001dde52e21d78cd03a6043142167cba0c774c"
+      "html_sha256": "1c872b99556acf3852ebc27721802b96691a60c798aaf05425eeb70b38221174",
+      "text_sha256": "b1bd1d0c60b1bd083c8f38253e417f7091833181d738c9c89f3cbd41a81fbdd8"
     },
     {
       "file": "universities/aoyama-gakuin/economics-math/index.html",
@@ -408,8 +408,8 @@
       "file": "web-learning.html",
       "url": "https://economic-tutoring.pages.dev/web-learning",
       "title": "受講者専用学習環境｜economic_tutoring",
-      "html_sha256": "18f9741c9d07b371db1b975ec95a5cae17c7d72c3067ad26640805af1826c379",
-      "text_sha256": "8f0756a6dc426852e9cfd650ec5a7e5247369b45a4a3a54a166f3162410d27d5"
+      "html_sha256": "b8b0dc9bfc6d56583cb39c00ece4412d29b204bc1f36a15273bcea49f1df7440",
+      "text_sha256": "32173cfb85fb560244337ddb3e5d38c5fda46e60eab99ba09dace6e365a0021e"
     }
   ]
 }
