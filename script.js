@@ -295,7 +295,10 @@
     } else if (path === '/consultation') {
       flag('consult');
       const hero = q('.hub-page-hero');
-      panel(hero,'<h1>無料でメール相談</h1><p>科目・困っていること・いつまでに、の3つを分かる範囲で。プランは決めなくても大丈夫です。</p>');
+      const intro = panel(hero,'<h1></h1><p></p>');
+      q('h1', intro).textContent = q('h1', hero).textContent;
+      q('p', intro).textContent = q('.hub-hero-lead', hero).textContent;
+      replaceHeading(q('.contact-form-button'), '無料相談フォームへ →');
       hide(hero,q('.consultation-routes'),q('.inquiry-intro'),q('.contact-card-form .contact-kicker'),q('.contact-card-form > h3'),q('.contact-card-form > p:not([class])'));
       fold(q('#trial-flow'),'継続を検討する方へ：有料体験の詳細');
       move(q('#contact'),q('.et-phone-panel'),'afterend');
