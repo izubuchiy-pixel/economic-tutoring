@@ -45,10 +45,8 @@ export function verifyOfferSources(source){
  const services=section(home,'services');
  assert.deepEqual([...services.matchAll(/href="(\/pricing#[^"]+)"/g)].map(x=>x[1]),['/pricing#single','/pricing#monthly'],'homepage exactly 2 current routes');
  assert.equal((pricing.match(/<article class="service-card">/g)||[]).length,2,'pricing 2 choices');
- for(const id of ['exam-intensive','learning-check-course']) {
-  const note=one(pricing,new RegExp('<details id="'+id+'"[^>]*>([\\s\\S]*?)<\\/details>','g'),id);
-  assert.match(plain(note),/新規受付[はを]終了/,'no new intake');
-  assert.ok(!/docs\.google\.com|data-direct-consultation/.test(note),'no closed-offer application');
+ for (const file of ['index.html','pricing.html','consultation/index.html','parents/index.html','economics-tutor.html','instagram/index.html','web-learning.html','tokusho.html','terms.html','site-config.js']) {
+   assert.doesNotMatch(source(file),/旧コース|試験特化|月4回・学習確認コース|授業なし学習確認|12,800円|69,800円/,file+' no retired course');
  }
  const trial=section(consultation,'trial-flow'), contact=section(consultation,'contact');
  assert.ok(consultation.indexOf('id="contact"') < consultation.indexOf('id="trial-flow"'),'free route before paid trial');

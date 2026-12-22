@@ -255,7 +255,7 @@ HPの積の微分は指導方法を示す自作例です。実際の教科書・
     content = '\n'.join(parts)
     # No internal paths or customer records are exported. Exact critical conditions stay present.
     assert '/Users/' not in content
-    for marker in ['29,800円', '54,800円', '12,800円', '22,800円', '7〜14日',
+    for marker in ['29,800円', '54,800円', '7〜14日',
                    '3,000円／60分', '資料 51', '∂U/∂x = y', 'C(3) = 3² + 4 = 13']:
         assert marker in content, marker
     assert not re.search(r'秋学期スタートキャンペーン|無料体験|autumn-trial|2026年9月28日〜10月14日', content)
@@ -267,7 +267,7 @@ HPの積の微分は指導方法を示す自作例です。実際の教科書・
         'status': 'GENERATED_PUBLIC_INFORMATION_SNAPSHOT', 'generated_at_jst': now.isoformat(),
         'source_base_commit': commit, 'page_count': len(pages), 'guide_count': len(guides),
         'product_count': len(products),
-        'product_count_scope': 'Current intake offers; the legacy quiz service data remains available to existing operations only',
+        'product_count_scope': 'Current public intake offers',
         'selection_summary_source': 'pricing.html#exam-options',
         'config_sha256': sha((SITE / 'site-config.js').read_bytes()),
         'pack_file': pack.name, 'pack_sha256': sha(pack.read_bytes()), 'pack_bytes': pack.stat().st_size,
