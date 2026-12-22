@@ -115,7 +115,7 @@ console.log(JSON.stringify({files:siteFiles(process.cwd()),config:context.window
     comparison.feed('<main>' + comparisons[0] + '</main>')
     comparison.close()
     plan_summary = comparison.result()
-    for marker in ['試験前3回集中パック', '18,000円', '授業＋学習サポート', '29,800円',
+    for marker in ['試験前の3回', '18,000円', '授業＋学習サポート', '29,800円',
                    '60分×3回', '54,800円']:
         assert marker in plan_summary, marker
     trial_routes = '単発・短期の申込みに体験は必須ではありません。'

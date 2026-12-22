@@ -41,7 +41,7 @@ export function verifyOfferSources(source){
  verifyHomepage(source);
  const pricing=source('pricing.html'), home=source('index.html'), consultation=source('consultation/index.html');
  const compare=one(pricing,/<div class="hub-intro" id="exam-options">([\s\S]*?)<\/div>/g,'pricing comparison');
- has(plain(compare),['60分6,600円','試験前3回集中パック','60分×3回','18,000円','月4回29,800円','月8回54,800円','税込'],'public price/value');
+ has(plain(compare),['60分6,600円','試験前の3回','60分×3回','18,000円','19,800円','1,800円','月4回29,800円','月8回54,800円','税込'],'public price/value');
  const services=section(home,'services');
  assert.deepEqual([...services.matchAll(/href="(\/pricing#[^"]+)"/g)].map(x=>x[1]),['/pricing#single','/pricing#monthly'],'homepage exactly 2 current routes');
  assert.equal((pricing.match(/<article class="service-card">/g)||[]).length,2,'pricing 2 choices');
@@ -60,7 +60,7 @@ export function verifyOfferSources(source){
 export function verifyAIAndParents(source){
  for(const file of ['ai/index.html','parents/index.html']) {
   const s=source(file);
-  has(plain(s),['初回相談・体験','3,000円','試験前3回集中パック','18,000円','29,800円'],file);
+  has(plain(s),['初回相談・体験','3,000円','18,000円','29,800円'],file);
   assert.ok(!/69,800円|#exam-intensive|#learning-check-course/.test(s),file+' no retired offer in public advice');
  }
 }
