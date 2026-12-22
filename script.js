@@ -285,7 +285,7 @@
       contextFold(nav, extra, '大学別・そのほかの案内');
     } else if (path === '/pricing') {
       const hero = q('.hub-page-hero');
-      panel(hero, '<h1>授業の受け方と料金</h1><p class="et-phone-note">表示は税込です。プラン未定でも相談できます。</p><a class="button button-navy" href="/consultation/#contact">無料で相談する →</a><ul class="et-phone-list"><li><a href="#single"><strong>単発・短期　6,600円／60分 →</strong><small>必要な問題を1対1で。体験不要。試験前3回は18,000円。</small></a></li><li><a href="#monthly"><strong>月4回・月8回　29,800円〜 →</strong><small>授業・課題・授業外の質問を継続して支援します。</small></a></li></ul>');
+      panel(hero, '<h1>授業の受け方と料金</h1><p class="et-phone-note">表示は税込です。プラン未定でも相談できます。</p><a class="button button-navy" href="/consultation/#contact">無料で相談する →</a><ul class="et-phone-list"><li><a href="#single"><strong>単発・短期　6,600円／60分 →</strong><small>必要な問題を1対1で。体験不要。試験前3回は18,000円。</small></a></li><li><a href="#monthly"><strong>授業＋学習サポート　月29,800円〜 →</strong><small>授業・課題・授業外の質問を継続して支援します。</small></a></li></ul>');
       hide(hero, q('#compare'));
       ['single','monthly','trial','referral','price-revision','faq'].forEach((id,i) => {
         const node = q('#'+id);
