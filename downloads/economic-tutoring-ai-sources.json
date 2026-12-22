@@ -1,7 +1,7 @@
 {
   "status": "GENERATED_PUBLIC_INFORMATION_SNAPSHOT",
-  "generated_at_jst": "2026-12-22T12:59:51.023019+09:00",
-  "source_base_commit": "d897ffe17701cc88c05c7c28e44f4c7083026f69",
+  "generated_at_jst": "2026-12-22T13:10:41.152172+09:00",
+  "source_base_commit": "1ad2114d282b207c8a86caa1af31312ec02209ff",
   "page_count": 55,
   "guide_count": 9,
   "product_count": 6,
@@ -9,8 +9,8 @@
   "selection_summary_source": "pricing.html#exam-options",
   "config_sha256": "b344f2adfb60f50aa1aa7ecbe8a879aca1eab6842443f60ded76433ca2a34631",
   "pack_file": "economic-tutoring-ai-information.txt",
-  "pack_sha256": "d58ae8eece80fba1feb1426ebcc311c59412184cb455584fd9d259d4b7e9cfc8",
-  "pack_bytes": 980013,
+  "pack_sha256": "3d8dc3fce43284976c03cd5fc33ffc24c00dba8011341517939c81aff0c9a215",
+  "pack_bytes": 980091,
   "sns_changed": false,
   "excluded_pages": [
     "404.html (error navigation)",
@@ -121,8 +121,8 @@
       "file": "index.html",
       "url": "https://economic-tutoring.pages.dev/",
       "title": "大学生の経済学・統計学・経済数学｜オンライン家庭教師・個別指導｜ET",
-      "html_sha256": "2f76095696f59f6396f9540e6b7a96f9c39212856f5df48c467c113d1859ea12",
-      "text_sha256": "960f615ca356eeb8426c2f1b6f90d0c4a6f0cb9eb3924ba7cb2a3903d0d74b96"
+      "html_sha256": "e803103d0ab6d37b19898ef58cb002fcf96f5e6c0d09f4d62bcd8435f8edc008",
+      "text_sha256": "c684e8643fc7cc3f36190b6a9a89fbbda7206d64f2affef8484a4318751155c1"
     },
     {
       "file": "instagram/index.html",
@@ -149,8 +149,8 @@
       "file": "pricing.html",
       "url": "https://economic-tutoring.pages.dev/pricing",
       "title": "料金｜単発・試験前3回・月額の個別指導｜economic_tutoring",
-      "html_sha256": "41537c1496a9fa125db2feee8cae37682bc36a751cc5222b62afc9c3ea80d81d",
-      "text_sha256": "91b92b650f00f170d15c0c726809e125918aab66b2bc78bc6f1166984d8d2d0b"
+      "html_sha256": "9104526a5789440359a8fdd262d721eb89ae837f2c34bf37c5a808043202898b",
+      "text_sha256": "22ff6f7fdb9069e78599eca24c79b865dfa3063a714be70dfec4ed117f8830e6"
     },
     {
       "file": "privacy.html",
