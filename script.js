@@ -276,7 +276,7 @@
     if (!phone.matches) return;
     if (path === '' || path === '/index') {
       flag('home');
-      replaceHeading(q('#home-title'), '大学の経済学・統計学のオンライン個別指導');
+      replaceHeading(q('#home-title'), '大学の経済学・統計学をオンラインで個別指導');
       replaceHeading(q('.home-mobile-lead'), '講義でつまずいた式も、試験前の1問も。');
       const nav = q('.home-mobile-routes');
       replaceHeading(q('a[href="/pricing"]', nav), '料金を見る →');
@@ -285,17 +285,17 @@
       contextFold(nav, extra, '大学別・そのほかの案内');
     } else if (path === '/pricing') {
       const hero = q('.hub-page-hero');
-      panel(hero, '<h1>料金・サービス</h1><p class="et-phone-note">表示は税込です。プラン未定でも相談できます。</p><ul class="et-phone-list"><li><a href="#single"><strong>単発・短期　6,600円／60分 →</strong><small>必要な問題を1対1で。体験不要。試験前3回は18,000円。</small></a></li><li><a href="#monthly"><strong>授業＋学習サポート　月29,800円〜 →</strong><small>個別授業・計画・授業外の質問・進捗確認。</small></a></li><li><a href="#learning-check-course"><strong>授業なし学習確認　1科目 月12,800円 →</strong><small>小テスト・解説・講師コメント。各科目月4回。</small></a></li></ul><a class="text-link" href="/consultation/">無料でメール相談する →</a>');
+      panel(hero, '<h1>授業の受け方と料金</h1><p class="et-phone-note">表示は税込です。プラン未定でも相談できます。</p><a class="button button-navy" href="/consultation/#contact">無料で相談する →</a><ul class="et-phone-list"><li><a href="#single"><strong>単発・短期　6,600円／60分 →</strong><small>必要な問題を1対1で。体験不要。試験前3回は18,000円。</small></a></li><li><a href="#monthly"><strong>月4回・月8回　29,800円〜 →</strong><small>授業・課題・授業外の質問を継続して支援します。</small></a></li></ul>');
       hide(hero, q('#compare'));
-      ['single','monthly','learning-check-course','trial','referral','price-revision','faq'].forEach((id,i) => {
+      ['single','monthly','trial','referral','price-revision','faq'].forEach((id,i) => {
         const node = q('#'+id);
         move(node,q('#contact'),'beforebegin');
-        fold(node,['単発・3回パックの詳細','月4回・月8回の詳細','授業なし学習確認の詳細','継続を検討する方向けの有料体験','紹介・ペア入会特典','新規申込みの料金について','よくある質問・利用条件'][i]);
+        fold(node,['単発・3回パックの詳細','月4回・月8回の詳細','任意の有料体験','紹介・ペア入会特典','新規申込みの料金について','よくある質問・利用条件'][i]);
       });
     } else if (path === '/consultation') {
       flag('consult');
       const hero = q('.hub-page-hero');
-      panel(hero,'<h1>無料でメール相談</h1><p>科目・希望時期・困っていることを、分かる範囲で。教材の添付は不要です。</p><p class="et-phone-note">単発・短期は体験不要。継続を検討する方は<a href="#trial-flow">有料体験（60分3,000円・税込）</a>も選べます。</p>');
+      panel(hero,'<h1>無料でメール相談</h1><p>科目・困っていること・いつまでに、の3つを分かる範囲で。プランは決めなくても大丈夫です。</p>');
       hide(hero,q('.consultation-routes'),q('.inquiry-intro'),q('.contact-card-form .contact-kicker'),q('.contact-card-form > h3'),q('.contact-card-form > p:not([class])'));
       fold(q('#trial-flow'),'継続を検討する方へ：有料体験の詳細');
       move(q('#contact'),q('.et-phone-panel'),'afterend');
