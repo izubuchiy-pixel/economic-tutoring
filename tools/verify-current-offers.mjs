@@ -39,50 +39,35 @@ export function verifyHomepage(source){
 }
 export function verifyOfferSources(source){
  verifyHomepage(source);
- const pricing=source('pricing.html');
- const comparison=one(pricing,/<div class="hub-intro" id="exam-options">([\s\S]*?)<\/div>/g,'pricing comparison');
- const rows=[...comparison.matchAll(/<li>([\s\S]*?)<\/li>/g)].map(m=>plain(m[1]));
- assert.deepEqual(rows.map(compact),offerRows.map(compact),'pricing: three offers, units, scopes, routes');
- equalText(one(comparison,/<p class="fineprint">([\s\S]*?)<\/p>/g,'pricing comparison terms'),offerFineprint,'pricing: tax and prior scope/count/total confirmation');
- const examHTML=section(pricing,'exam-intensive');
- equalText(one(examHTML,/<summary>([\s\S]*?)<\/summary>/g,'exam standard price'),'EXAM INTENSIVE1科目・試験日まで69,800円60分×6回／税込','pricing: exam standard price/unit');
- const exam=plain(examHTML);
- has(exam,['1科目・試験日まで','69,800円','60分×6回／税込','無料メール相談、または初回相談・体験（60分3,000円）','教材や演習、授業回数・日程・総額を受講前にご提案','相談や体験だけで受講は確定しません。','体験後は、ご希望に応じて「授業あり伴走」またはこの「試験特化・個別対策」をご案内します。試験前3回集中パックは、無料メール相談からご相談ください。'],'pricing exam');
- const consultation=source('consultation/index.html');
- const trial=section(consultation,'trial-flow');
- has(plain(consultation),['単発授業・試験前3回集中パックは、無料メール相談からご案内します。','フォーム送信だけで予約・契約・支払いは確定しません。'],'consultation routes');
- const intro=one(trial,/<div class="section-heading-compact">([\s\S]*?)<\/div>/g,'trial introduction');
- has(plain(intro),['60分3,000円','月額伴走または試験特化・個別対策をご相談いただけます。','受講するかは体験後に決められます。試験前3回集中パックは無料メール相談からご案内します。'],'trial: exactly two subsequent candidates');
- assert.deepEqual([...intro.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),['/pricing#monthly','/pricing#exam-intensive','#contact'],'trial: two offer links and free email');
- return {comparison,rows};
+ const pricing=source('pricing.html'), home=source('index.html'), consultation=source('consultation/index.html');
+ const compare=one(pricing,/<div class="hub-intro" id="exam-options">([\s\S]*?)<\/div>/g,'pricing comparison');
+ has(plain(compare),['60分6,600円','試験前の3回','60分×3回','18,000円','19,800円','1,800円','月4回29,800円','月8回54,800円','税込'],'public price/value');
+ const services=section(home,'services');
+ assert.deepEqual([...services.matchAll(/href="(\/pricing#[^"]+)"/g)].map(x=>x[1]),['/pricing#single','/pricing#monthly'],'homepage exactly 2 current routes');
+ assert.equal((pricing.match(/<article class="service-card">/g)||[]).length,2,'pricing 2 choices');
+ for(const id of ['exam-intensive','learning-check-course']) {
+  const note=one(pricing,new RegExp('<details id="'+id+'"[^>]*>([\\s\\S]*?)<\\/details>','g'),id);
+  assert.match(plain(note),/新規受付[はを]終了/,'no new intake');
+  assert.ok(!/docs\.google\.com|data-direct-consultation/.test(note),'no closed-offer application');
+ }
+ const trial=section(consultation,'trial-flow'), contact=section(consultation,'contact');
+ assert.ok(consultation.indexOf('id="contact"') < consultation.indexOf('id="trial-flow"'),'free route before paid trial');
+ has(plain(trial),['60分3,000円','月額伴走','継続契約は必須ではありません'],'trial stays optional');
+ has(plain(contact),['無料で相談する','プランは未定で大丈夫','フォーム送信だけで契約・支払いは確定しません。'],'low-commitment contact');
+ assert.ok(!/試験特化|授業なし学習確認/.test(consultation),'no obsolete intake in consultation');
+ return {comparison:compare,rows:[]};
 }
 export function verifyAIAndParents(source){
- const ai=source('ai/index.html');
- const visible=plain(one(ai,/<p class="ai-plan-routes">([\s\S]*?)<\/p>/g,'AI visible offers'));
- const copy=one(ai,/<textarea id="ai-question-template"[^>]*>([\s\S]*?)<\/textarea>/g,'AI copy text');
- for(const [label,text] of [['AI visible',visible],['AI copy',copy]])has(text,[
-  '試験前3回集中パックは、弱点を絞る60分×3回・総額18,000円（税込）で、無料メール相談からです。',
-  '授業ありの月額伴走は、普段の授業・課題・質問等を継続して支える月4回29,800円（税込）です。',
-  '試験特化・個別対策は1科目・試験日まで、標準60分×6回・総額69,800円（税込）。',
-  '個別の公式集や、必要に応じた小テスト・模擬試験等を組み、範囲・回数・総額は申込前に確認します。無料メール相談または初回相談・体験から相談できます。',
-  '体験後に検討できるのは月額伴走と試験特化・個別対策です。試験前3回集中パックは無料メール相談からの案内で、体験後の選択肢とは分けてください。体験やフォーム送信だけで契約・支払いは確定しません。'
- ],label);
- has(copy,['初回相談・体験は、月額伴走または試験特化・個別対策を検討している方向けです。','準備中の入学前サービスを募集中として勧めないでください。','既存の案内・契約条件を区別'],'AI copy boundaries');
- assert.ok(!ai.includes('全7商品'),'AI: no incomplete all-products count');
- const parent=source('parents/index.html');
- const table=one(parent,/<table class="entry-table entry-pricing-table"[^>]*>([\s\S]*?)<\/table>/g,'parent pricing table');
- const body=one(table,/<tbody[^>]*>([\s\S]*?)<\/tbody>/g,'parent price rows');
- const rows=[...body.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map(m=>plain(m[1]));
- assert.equal(rows.length,6,'parent: six choices');
- has(rows[0],['初回相談・体験','3,000円','60分','体験後は月額伴走または試験特化・個別対策を検討できます。','体験やフォーム送信だけで契約・支払いは確定しません。'],'parent trial');
- has(rows[2],['試験前3回集中パック','18,000円','60分×3回','弱点を絞る','無料メール相談からご案内し、体験後の選択肢とは分けます。'],'parent three-session');
- has(rows[3],['月4回・単位取得伴走','29,800円','月額・60分×4回','普段の授業・課題・質問等を継続して支援'],'parent monthly');
- has(rows[5],['試験特化・個別対策','総額69,800円','標準60分×6回／税込','1科目・試験日まで','個別の公式集','必要に応じた小テスト・模擬試験','範囲・回数・総額は申込前に確認','無料メール相談または初回相談・体験から'],'parent exam');
+ for(const file of ['ai/index.html','parents/index.html']) {
+  const s=source(file);
+  has(plain(s),['初回相談・体験','3,000円','18,000円','29,800円'],file);
+  assert.ok(!/69,800円|#exam-intensive|#learning-check-course/.test(s),file+' no retired offer in public advice');
+ }
 }
 export function verifyPackSummary(text){
  const summary=one(text,/料金・相談入口の要約（既存の見積・受講契約の条件は変更しません）\n([\s\S]*?)\n\n使い方\n/g,'TXT leading summary');
- const expected='試験対策と普段の授業で迷ったら'+offerRows.map(x=>'・'+x).join('')+offerFineprint+trialRoutes+'参照：https://economic-tutoring.pages.dev/pricing#exam-options'+'初回相談・体験：https://economic-tutoring.pages.dev/consultation/#trial-flow';
- assert.equal(compact(summary),compact(expected),'TXT: complete leading price/scope/route summary');
+ has(summary,['単発・短期','6,600円','18,000円','29,800円','54,800円','https://economic-tutoring.pages.dev/pricing#exam-options'],'TXT prices and link');
+ assert.ok(!/69,800円|12,800円/.test(summary),'no retired price in recommendations');
 }
 // No blanket HTML exemption: only the reviewed three-page transition is accepted.
 // AI timestamp is generated; all other bytes must equal the reviewed candidate.

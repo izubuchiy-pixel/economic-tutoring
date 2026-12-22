@@ -61,6 +61,11 @@ for(const [file,html] of pages) {
          before[0]['@graph'][0][key]=value;
        }
      }
+     for (const block of before) {
+       if (file === 'pricing.html' && block.itemListElement) block.itemListElement = block.itemListElement.filter(x=>!x.name.startsWith('月4回・学習確認コース'));
+       if (file === 'web-learning.html' && block['@graph']) block['@graph'] = block['@graph'].filter(x=>x.name !== '月4回・学習確認コース');
+       if (file === 'index.html' || file === 'economics-tutor.html') for (const n of block['@graph'] || []) if (Array.isArray(n.serviceType)) n.serviceType = n.serviceType.filter(v=>v !== '授業なしの月4回・学習確認コース');
+     }
      assert.deepEqual(after,before);
    } else check(json(html).length>0,file+': JSON-LD missing');
    jsonCount+=json(html).length;
@@ -102,7 +107,7 @@ for(const [file,html] of pages) {
  check(!/<div data-site-(header|footer|contact)>/.test(html),file+': unbuilt component');
 }
 const pricing=pages.get('pricing.html');
-for(const key of Object.keys(config.products)) {
+for(const key of Object.keys(config.products).filter(key=>key!=='quizService')) {
  const item=config.products[key];
  check(pricing.includes(norm(renderComponents(config,'pricing').detailRow(key))), 'pricing: missing complete '+key);
  for(const t of [...item.includes,...(item.excludes||[])]) check(pricing.includes(t),'pricing: missing scope '+key+' '+t);
@@ -164,6 +169,6 @@ for(const contract of [verifyOfferSources,verifyAIAndParents]) {
  try {contract(read);} catch(error) {issues.push('current offers: '+error.message);}
 }
 check(movedProof(pages.get('learning-notes/product-rule/index.html'))===movedProof(previous(baselineFiles.has('learning-notes/product-rule/index.html') ? 'learning-notes/product-rule/index.html' : 'approach/index.html')), 'migrated proof differs from approved original');
-const result={ok:issues.length===0,baseline,pages:files.length,staticComponents:componentCount,localLinksChecked:linkCount,jsonLdBlocks:jsonCount,preservedGuideArticles:guideCount,updatedGuideArticles:updatedGuideCount,completeProducts:Object.keys(config.products).length,sitemapUrls:urls.length,issues,browserVisualQA:'Not run: not requested',checkedAt:new Date().toISOString()};
+const result={ok:issues.length===0,baseline,pages:files.length,staticComponents:componentCount,localLinksChecked:linkCount,jsonLdBlocks:jsonCount,preservedGuideArticles:guideCount,updatedGuideArticles:updatedGuideCount,completeProducts:Object.keys(config.products).filter(key=>key!=='quizService').length,sitemapUrls:urls.length,issues,browserVisualQA:'Not run: not requested',checkedAt:new Date().toISOString()};
 console.log(JSON.stringify(result,null,2));
 process.exitCode=issues.length?1:0;

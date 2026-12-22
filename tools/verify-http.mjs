@@ -19,7 +19,7 @@ for(let start=0;start<urls.length;start+=4) await Promise.all(urls.slice(start,s
  if(route==='/hp-refresh.css')url.search='?v=8';
  if(route==='/site-polish.css')url.search='?v=1';
  if(route==='/entry-navigation.css')url.search='?v=1';
- if(route==='/script.js')url.search='?v=40';
+ if(route==='/script.js')url.search='?v=41';
  if(route==='/site-config.js')url.search='?v=31';
  if(route==='/university-curricula.css')url.search='?v=2';
  if(route==='/university-finder.css'||route==='/university-finder.js')url.search='?v=1';

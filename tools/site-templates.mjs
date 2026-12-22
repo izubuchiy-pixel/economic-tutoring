@@ -174,9 +174,9 @@ export function renderComponents(site, page) {
           <p class="contact-kicker">CONSULTATION FORM</p>
           <h3>${isParentPage ? '保護者の方からも、相談できます。' : 'フォームで、今の状況を送る。'}</h3>${hasLearnerScope ? `
           <div class="inquiry-example" id="learner-contact"><h4>社会人・大学院生の方も、同じフォームから。</h4><p>「ご相談者」で、在学していない方は「本人（学生以外）」、大学院生・専門職大学院生は「学生本人」を選んでください。保護者の方は「保護者」を選べます。</p><p>学校情報は在学中の方のみ、期限は分かる範囲で構いません。会社名・年齢は不要です。対応可否は教材・問題を確認してご案内します。</p></div>` : ''}
-          <p>${isParentPage ? 'フォームの「ご相談者」で「保護者」を選んでください。大学・期限などは「不明」「未定」でも構いません。科目が分からない場合は「その他」を選べます。入力が難しい場合は下記メールでも相談できます。' : hasLearnerScope ? '学習の目的、科目・教材名、困っている問題や箇所を分かる範囲でお知らせください。教材や答案の添付は不要です。資料の共有方法は返信後にご案内します。' : '大学・学年、科目、希望時期、困りごとなどを入力します。講義資料や答案の添付は不要です。'}</p>
+          <p>${isParentPage ? 'フォームの「ご相談者」で「保護者」を選んでください。大学・期限などは「不明」「未定」でも構いません。科目が分からない場合は「その他」を選べます。入力が難しい場合は下記メールでも相談できます。' : hasLearnerScope ? (page === 'consultation' ? '科目、困っていること、いつまでに取り組みたいかを分かる範囲でお知らせください。プランは未定で大丈夫です。教材・答案は返信後にご案内する方法で共有できます。' : '学習の目的、科目・教材名、困っている問題や箇所を分かる範囲でお知らせください。教材や答案の添付は不要です。資料の共有方法は返信後にご案内します。') : '大学・学年、科目、希望時期、困りごとなどを入力します。講義資料や答案の添付は不要です。'}</p>
           <details class="inquiry-example inquiry-writing-example"><summary>困りごとの書き方の例を見る</summary><p>${isParentPage ? '保護者です。大学生の子どもが経済数学の授業で困っています。まず、支援内容と費用について確認したいです。' : entryExamples[page] || '統計学の検定で、どの公式を使うのか判断できません。授業の演習を一人で進められるようになりたいです。'}</p></details>
-          <a class="button button-navy contact-form-button" href="${site.consultationForm.url}" target="_blank" rel="noopener">${isParentPage ? '保護者として相談する' : '科目と困りごとを相談する'}</a>
+          <a class="button button-navy contact-form-button" href="${site.consultationForm.url}" target="_blank" rel="noopener">${isParentPage ? '保護者として相談する' : page === 'consultation' ? '無料で相談する' : '科目と困りごとを相談する'}</a>
           <p class="contact-assurance">フォーム送信だけで契約・支払いは確定しません。</p>${isParentPage ? '\n          <p class="fineprint">成績や答案など、本人の個人情報は同意なく送らないでください。実際の受講はご本人の希望も確認して進めます。</p>' : ''}
           ${inquirySteps}
           <p class="inquiry-button-help">フォームでいただいた内容を確認し、事業用メールからご連絡します。</p>
