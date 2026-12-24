@@ -16,25 +16,25 @@ const offerRows=[
 const offerFineprint='表示は税込です。試験特化・個別対策は、扱う範囲・教材・授業回数と総額を申込み前にご案内します。';
 export function verifyPreclass(html){
  const main=one(html,/<main\b[^>]*>([\s\S]*?)<\/main>/g,'preclass main');
- assert.ok(html.includes('noindex,nofollow'),'preclass: noindex/nofollow retained');
- equalText(one(main,/<p class="preclass-status">([\s\S]*?)<\/p>/g,'preclass status'),'コース紹介・受付開始前','preclass: closed status');
- equalText(one(main,/<p class="preclass-notice">([\s\S]*?)<\/p>/g,'preclass notice'),'お申込みの受付は始めていません。現在はコースの紹介のみです。応募・お支払い・利用開始の受付は行っていません。','preclass: no intake/payment/start');
+ assert.ok(html.includes('index,follow')&&!html.includes('noindex'),'preclass: approved public indexing');
+ equalText(one(main,/<p class="preclass-status">([\s\S]*?)<\/p>/g,'preclass status'),'入学前コース・お申込み相談受付中','preclass: consultation status');
+ has(plain(main),['税込6,500円・30日間・自動更新なし','フォーム送信だけでは契約・支払い・利用開始は確定しません。','52本','ライブ授業','正式なお申込みは保護者から','土日祝を除く2営業日以内','返金先を確認した後7営業日以内','返金手数料はETが負担します。','法令上認められる権利を制限するものではありません。'],'preclass: full approved terms');
  const facts=one(main,/<dl class="preclass-facts">([\s\S]*?)<\/dl>/g,'preclass facts');
  const pairs=[...facts.matchAll(/<dt>([\s\S]*?)<\/dt><dd>([\s\S]*?)<\/dd>/g)].map(m=>[plain(m[1]),plain(m[2])]);
- assert.deepEqual(pairs,[['料金','税込6,500円・一括の都度払い'],['利用期間','教材を利用できる状態になってから30日間'],['更新','自動更新なし'],['対象','経済学部への入学を控え、数学の土台を準備したい方'],['18歳未満の方','正式なお申込みは保護者からお手続きください。']],'preclass: price/period/renewal/guardian');
- has(plain(main),['現在、大学入学前コースの応募は受け付けていません。','このページから応募・支払い・利用開始の手続きはできません。'],'preclass: intake remains closed');
- assert.ok(!/<(?:form|iframe|input|button|object|embed|script)\b/i.test(main),'preclass: no application controls');
+ assert.deepEqual(pairs,[['料金','税込6,500円・一括の都度払い'],['お支払い','銀行振込（手数料はお客様負担）・振込案内後7日以内、かつ利用開始前まで'],['利用期間','双方で合意した利用開始時から30日間'],['更新','自動更新なし'],['対象','経済学部への入学を控え、数学の土台を準備したい方'],['18歳未満の方','正式なお申込みは保護者からお手続きください。']],'preclass: price/payment/period/renewal/guardian');
+ assert.ok(!/<(?:form|iframe|input|button|object|embed|script)\b/i.test(main),'preclass: no embedded input/payment controls');
  assert.ok(!/\b(?:on\w+|action|formaction)\s*=/i.test(main),'preclass: no inline application actions');
- const allowed=['/','/guides/economics-math-basics','/guides/university-statistics-study-order','/subjects'];
+ const formUrl='https://docs.google.com/forms/d/e/1FAIpQLSdDfuzpHmVM8tttRHmbgs8OqMxnbnQH7eaDENhmxJKGRLQxMg/viewform?usp=publish-editor';
  const links=[...main.matchAll(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)].map(m=>m[1]??m[2]??m[3]);
- assert.deepEqual(links,['/','/guides/economics-math-basics','/guides/university-statistics-study-order','/subjects','/'],'preclass: only existing navigation/free guides');
- assert.ok(links.every(u=>allowed.includes(u)),'preclass: no intake/form/mail/payment link');
- assert.ok(!/受付開始しました|募集中|応募受付中/.test(plain(main)),'preclass: no open-intake claim');
+ assert.equal(links.filter(x=>x===formUrl).length,1,'preclass: sole dedicated respondent form');
+ const allowed=['/','#preclass-application','mailto:economic.tutoring.office@gmail.com','/terms','/terms#preclass-individual','/tokusho','/privacy','/guides/economics-math-basics','/guides/university-statistics-study-order','/subjects',formUrl];
+ assert.ok(links.every(u=>allowed.includes(u)),'preclass: no unapproved links');
+ assert.ok(!/受付開始前|準備中|受け付けていません/.test(plain(main)),'preclass: no obsolete closed status');
 }
 export function verifyHomepage(source){
  const home=source('index.html');
  const box=one(home,/<div class="hub-precollege">([\s\S]*?)<\/div>/g,'homepage preclass');
- equalText(one(box,/<p>([\s\S]*?)<\/p>/g,'homepage preclass paragraph'),"料金は税込6,500円・一括の都度払いです。教材を利用できる状態になってから30日間で、自動更新はありません。現在は受付開始前です。",'homepage: exact approved closed-intake terms');
+ equalText(one(box,/<p>([\s\S]*?)<\/p>/g,'homepage preclass paragraph'),"料金は税込6,500円・一括の都度払いです。双方で合意した利用開始時から30日間で、自動更新はありません。お申込み相談の受付を開始しました。",'homepage: exact approved intake terms');
  assert.deepEqual([...box.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),['/before-university/'],'homepage: introduction link only');
 }
 export function verifyOfferSources(source){
