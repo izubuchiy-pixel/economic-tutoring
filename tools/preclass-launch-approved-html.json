@@ -1,0 +1,22 @@
+{
+  "index.html": {
+    "before": "b78eae94eba7476d08b6f4669489cefa1d040a96736cd8da82a8e67aae8bd45e",
+    "after": "408beb5be6b6920fea11768a36da3befbd424c0aa0dbf371cc3c40cf2b484b64"
+  },
+  "ai/index.html": {
+    "before": "7c8015e584d2ba9e1bd8777edd0481beb9131e6ab0270707702dd2fd8e767e21",
+    "after": "fab1cc3207cd439b761654faff924637bed45131a4f03ee01bc1c413f24dc591"
+  },
+  "before-university/index.html": {
+    "before": "27929b5e9aba517438afc79a891c7508d1094e658279df0cdbb84865d97c8aeb",
+    "after": "5381c24b12ddb21fb39f72ce5be942969558ee67cdac828073a62de1e1d809f6"
+  },
+  "terms.html": {
+    "before": "73ba1af0361ebcc2e87b5ea48f238a8b28104e2edf1404a33ac75713706f0b0a",
+    "after": "db13cb7949b2137852e34fd43b6647f5c206fa9f7f861def2c01e762e4c88500"
+  },
+  "tokusho.html": {
+    "before": "1c872b99556acf3852ebc27721802b96691a60c798aaf05425eeb70b38221174",
+    "after": "9f04a25de4bf454d548665373960c87abb5a855777e0a03ae25195460c296eed"
+  }
+}

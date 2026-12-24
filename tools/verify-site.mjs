@@ -67,6 +67,7 @@ for(const [file,html] of pages) {
        if (file === 'index.html' || file === 'economics-tutor.html') for (const n of block['@graph'] || []) if (Array.isArray(n.serviceType)) n.serviceType = n.serviceType.filter(v=>v !== '授業なしの月4回・学習確認コース');
      }
      if (file === 'economics-tutor.html') for (const block of before) for (const item of block['@graph'] || []) if (item['@type'] === 'FAQPage') item.mainEntity = item.mainEntity.filter(q=>q.name!=='授業を受けないコースもありますか？');
+     if(file==='before-university/index.html' && before[0]?.name==='大学入学前コース・受付開始前') before[0].name='大学入学前コース';
      assert.deepEqual(after,before);
    } else check(json(html).length>0,file+': JSON-LD missing');
    jsonCount+=json(html).length;
@@ -148,14 +149,14 @@ check(read('script.js').includes('event.key === "Escape"'),'Escape handling miss
 const urls=[...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 const oldUrls=[...previous('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 for(const url of oldUrls) check(urls.includes(url),'old sitemap URL removed '+url);
-check(urls.length===18+entryPages.length+3,'sitemap count');
+check(urls.length===18+entryPages.length+4,'sitemap count');
 for (const file of editorialPages) {
  const html=pages.get(file);
  check(!!html, file+': missing editorial page');
  if(file==='before-university/index.html') {
-  check(html.includes('noindex,nofollow'),file+': draft must remain noindex');
+  check(html.includes('index,follow')&&!html.includes('noindex'),file+': approved indexing');
   try {verifyPreclass(html);} catch(error) {issues.push(file+': '+error.message);}
-  check(!urls.includes('https://economic-tutoring.pages.dev/before-university/'),file+': draft in sitemap');
+  check(urls.filter(x=>x==='https://economic-tutoring.pages.dev/before-university/').length===1,file+': public course sitemap entry');
  } else check(urls.includes('https://economic-tutoring.pages.dev/'+file.replace(/index\.html$/,'')),file+': missing sitemap entry');
 }
 check(urls.length===new Set(urls).size,'duplicate sitemap URL');
