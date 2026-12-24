@@ -1,21 +1,20 @@
 {
   "status": "GENERATED_PUBLIC_INFORMATION_SNAPSHOT",
-  "generated_at_jst": "2026-12-22T13:58:27.036663+09:00",
-  "source_base_commit": "0bbe701da2ba45f374a428110a5baff74a5554f8",
-  "page_count": 55,
+  "generated_at_jst": "2026-12-24T16:01:32.807845+09:00",
+  "source_base_commit": "5db3ee51d4c182e44707de002b6888f27c533c32",
+  "page_count": 56,
   "guide_count": 9,
   "product_count": 6,
   "product_count_scope": "Current public intake offers",
   "selection_summary_source": "pricing.html#exam-options",
   "config_sha256": "a56749e850e30b8ec59634dedf40a3b4823fd00450915e7e9bf8993f22f21587",
   "pack_file": "economic-tutoring-ai-information.txt",
-  "pack_sha256": "4a32571d8ec548a2bdb378efb44964086b20248efa34d1fde1a038538e36e120",
-  "pack_bytes": 980570,
+  "pack_sha256": "3ddaf568eadbb05a11d33e9d7be485968e641c3741c02b9a11bedd70642c51ff",
+  "pack_bytes": 990162,
   "sns_changed": false,
   "excluded_pages": [
     "404.html (error navigation)",
-    "ai/index.html (download instructions)",
-    "before-university/index.html (course introduction; applications closed)"
+    "ai/index.html (download instructions)"
   ],
   "scope": "Official public HTML main text, body links, public service configuration, owner-confirmed lesson clarifications",
   "limitations": [
@@ -32,6 +31,13 @@
       "title": "私たちの学び方｜Economic Tutoringお小遣いと平均の位置お小遣いと平均の位置お小遣いと平均の位置",
       "html_sha256": "a12a10d2c9021beb6d37f257eabf75ff0d799ad921572c904ff5df0499f7794a",
       "text_sha256": "3ee8ce5247fb765496c3a8e4b32ec5756ca1e61b2af952caceab5caa07c12aeb"
+    },
+    {
+      "file": "before-university/index.html",
+      "url": "https://economic-tutoring.pages.dev/before-university/",
+      "title": "大学入学前コース｜Economic Tutoring",
+      "html_sha256": "5381c24b12ddb21fb39f72ce5be942969558ee67cdac828073a62de1e1d809f6",
+      "text_sha256": "d26b05d92992b7f8d50f06ac36bd57fbcf59690953f17afb26066e0ee320fe20"
     },
     {
       "file": "consultation/index.html",
@@ -121,8 +127,8 @@
       "file": "index.html",
       "url": "https://economic-tutoring.pages.dev/",
       "title": "大学生の経済学・統計学・経済数学｜オンライン家庭教師・個別指導｜ET",
-      "html_sha256": "b78eae94eba7476d08b6f4669489cefa1d040a96736cd8da82a8e67aae8bd45e",
-      "text_sha256": "9341c3e818e961954a50d0c8d452c7b68c0fa59d5b14c90a99f27d0f23f3e121"
+      "html_sha256": "408beb5be6b6920fea11768a36da3befbd424c0aa0dbf371cc3c40cf2b484b64",
+      "text_sha256": "a754c74742b46a4bb5561bcdc6fa8cccc24efa1002e9e9013c96ad877c92aab4"
     },
     {
       "file": "instagram/index.html",
@@ -177,15 +183,15 @@
       "file": "terms.html",
       "url": "https://economic-tutoring.pages.dev/terms",
       "title": "利用案内・受講規約｜economic_tutoring",
-      "html_sha256": "73ba1af0361ebcc2e87b5ea48f238a8b28104e2edf1404a33ac75713706f0b0a",
-      "text_sha256": "d1181460c52b9c078e53ba54033387a6f3f3fd527ddc8a82ea886f5dd95c57dc"
+      "html_sha256": "db13cb7949b2137852e34fd43b6647f5c206fa9f7f861def2c01e762e4c88500",
+      "text_sha256": "9eed3a800a79f491fb1f6cb149a744b12d00a32d07f8f0796385f0ac60cc1318"
     },
     {
       "file": "tokusho.html",
       "url": "https://economic-tutoring.pages.dev/tokusho",
       "title": "特定商取引法に基づく表記｜economic_tutoring",
-      "html_sha256": "1c872b99556acf3852ebc27721802b96691a60c798aaf05425eeb70b38221174",
-      "text_sha256": "b1bd1d0c60b1bd083c8f38253e417f7091833181d738c9c89f3cbd41a81fbdd8"
+      "html_sha256": "9f04a25de4bf454d548665373960c87abb5a855777e0a03ae25195460c296eed",
+      "text_sha256": "6da4e5f791e740226b6d2208c95b0c2a2daca9af7d0477a2656a472c924f32f2"
     },
     {
       "file": "universities/aoyama-gakuin/economics-math/index.html",
